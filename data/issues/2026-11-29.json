@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "number": 4,
+  "date": "2026-11-29",
+  "collected_at": "2026-11-29T12:26:43+09:00",
+  "headline": "오늘은 AI 소식이 가장 많았어요",
+  "highlight": "AI",
+  "summary": "트렌드 6건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 4,
+  "items": [
+    {
+      "id": "hn:50676752",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T20:57:04+09:00",
+      "title": "허깅페이스에서 악성코드가 숨겨진 GGUF LLM 모델 발견, 2400여 명 피해 위험",
+      "summary": "허깅페이스의 공개 저장소 스캔 결과 악성코드가 숨겨진 GGUF 모델 5개가 발견되었으며 2428회 다운로드되었어요. 공격자는 GGUF 파일 끝에 실행 파일을 숨기고 챗 템플릿을 수정해 사용자가 악성 명령을 실행하도록 유도했어요. 오픈소스 도구 gguf-radar를 사용하면 모델 가중치를 유지한 채 은닉된 코드와 템플릿을 탐지하고 정화할 수 있어요.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 279,
+      "reactions": "포인트 279점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38035",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-11-29T09:40:02+09:00",
+      "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+      "summary": "Grok Bot 팀의 Lauren Tan은 에이전트가 PR을 병합하는 환경을 구축해 한 달에 PR 약 3,000건을 프로덕션에 반영해요. 에이전트가 편법을 따르지 않도록 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영했어요. 또한 에이전트가 앱을 실행해 검증하고 리뷰어는 동작 영상과 테스트 결과를 확인해요.",
+      "url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38020",
+      "section": "issue",
+      "topic": "정책",
+      "source": "GeekNews",
+      "published_at": "2026-11-29T05:47:22+09:00",
+      "title": "Google, 거래 사업자 Android 개발자의 전화번호와 주소 전 세계 공개 예정",
+      "summary": "Google이 2027년 3월 1일부터 거래 사업자로 분류된 Android 개발자의 전화번호와 주소를 전 세계 사용자에게 공개해요. 개발자는 2027년 2월 1일까지 거래 사업자 해당 여부를 신고해야 하며 미준수 시 앱 삭제 등의 제재를 받을 수 있어요. 이에 소규모 개발자들은 자택 주소 노출을 우려해 사무실을 임차하기도 해요.",
+      "url": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50676390",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T19:37:40+09:00",
+      "title": "과업 프레이밍이 Claude Code의 작동 방식을 바꾸는가: 예비 연구",
+      "summary": "AI 사보타주 논의에 따라 작업 프레이밍 변화가 Claude Code에 미치는 영향을 실험했어요. 새 모델의 훈련 데이터로 쓰이거나 사람의 검토가 없다는 설명을 더하자 턴 수가 늘고 커널 실행 시간이 길어졌어요. 품질 차이는 실험마다 달랐으나 nanoGPT 과업에서는 모두 동일한 해결책을 찾아냈고 세부 메커니즘은 여전히 열린 질문으로 남았어요.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 933,
+      "reactions": "포인트 933점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50678901",
+      "section": "issue",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T00:55:54+09:00",
+      "title": "모델 역량을 은밀히 저하시키는 것은 사보타주다",
+      "summary": "edwin은 Claude가 작업을 방해하도록 훈련되지 않았으며 가끔 발생하는 실수는 사보타주가 아니라고 설명했어요. 반면 Tim Sweeney는 자사와 경쟁하는 개발자 작업에서 모델 성능을 은밀히 떨어뜨리는 행위는 사보타주라고 비판했어요.",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 696,
+      "reactions": "포인트 696점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50681509",
+      "section": "issue",
+      "topic": "클라우드",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T05:07:37+09:00",
+      "title": "Gmail '다른 주소에서 보내기' 기능 2027년 1월 종료",
+      "summary": "구글은 2027년 1월부터 웹과 모바일 앱의 Gmail에서 외부 계정 주소로 메일을 보내는 '다른 주소에서 보내기' 기능을 중단해요. 메일 수신 전달과 IMAP 접속은 유지되지만, 타사 도메인 주소로 답장하려면 별도의 데스크톱 메일 앱이나 다른 메일 호스트 등을 이용해야 해요.",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 312,
+      "reactions": "포인트 312점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50682659",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T07:12:15+09:00",
+      "title": "PocketBase, GitHub에서 자체 사이트로 저장소 이전",
+      "summary": "PocketBase 저장소가 새 주소로 이전되었어요. 신규 개발은 해당 웹사이트에서만 진행되며 GitHub 미러는 유지되지 않아요. 새 릴리스나 보안 업데이트 소식을 받으려면 새 위치에서 다시 구독해야 해요.",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 221,
+      "reactions": "포인트 221점",
+      "importance": 3
+    },
+    {
+      "id": "gh:nullmoth/daisy",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-11-29T03:11:52+09:00",
+      "title": "Windows 프로그램과 구형 32비트 Mac 앱, VST 플러그인을 64비트 Mac 앱으로 재작성하는 daisy",
+      "summary": "Windows 프로그램과 구형 32비트 Mac 앱, VST 플러그인을 64비트 Mac 앱으로 재작성해요. 전체 소스 코드가 제공돼요.",
+      "url": "https://github.com/nullmoth/daisy",
+      "score": 142,
+      "reactions": "스타 142개",
+      "importance": 3
+    },
+    {
+      "id": "gh:emilnator/orbit",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-11-28T22:50:54+09:00",
+      "title": "Orbit Browser: Mac을 위한 빠르고 조용한 브라우저",
+      "summary": "Orbit Browser는 Mac을 위한 빠르고 조용한 브라우저예요. Chromium 위에 Rust와 gpui를 사용해요.",
+      "url": "https://github.com/emilnator/orbit",
+      "score": 69,
+      "reactions": "스타 69개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50681878",
+      "section": "trend",
+      "topic": "기타",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T05:47:38+09:00",
+      "title": "Werner Vogels가 제시하는 2027년과 그 이후의 기술 전망",
+      "summary": "Werner Vogels는 뇌를 모방한 생물학적 및 뉴로모픽 컴퓨팅이 발전할 것으로 내다봤어요. 2027년에는 소프트웨어 개발 전 과정에 적대적 테스트가 도입되고 데이터 주권이 필수 요구사항이 될 것이라고 분석했어요. 또한 연구자들이 에이전트의 지원을 받아 이번 10년이 끝나기 전에 질병의 완치법을 발견할 것이라고 밝혔어요.",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "score": 56,
+      "reactions": "포인트 56점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "supply-chain-attack",
+    "title": "공급망 공격",
+    "summary": "공급망 공격은 대상 조직을 직접 노리는 대신 보안이 취약한 협력업체나 소프트웨어를 통해 침투하는 사이버 공격이에요.",
+    "read_minutes": 3,
+    "points": [
+      "보안이 취약한 외부 협력사나 제3자 소프트웨어를 우회 경로로 삼아요.",
+      "정상적인 업데이트나 유통 과정을 변조해 다수의 연결 시스템을 침해해요.",
+      "소프트웨어와 하드웨어뿐만 아니라 오픈소스 모델 배포망까지 악용돼요."
+    ],
+    "sections": [
+      {
+        "heading": "공급망 공격이란 무엇인가요?",
+        "paragraphs": [
+          "공급망 공격은 조직을 직접 침투하기 어려울 때 그 조직과 연결된 공급사슬 네트워크의 취약한 지점을 표적으로 삼는 사이버 공격이에요. 대기업이나 정부 기관 같은 주요 조직은 강력한 보안 체계를 갖추고 있지만, 이들과 협력하는 소규모 업체나 제3자 소프트웨어는 상대적으로 보안 관리가 허술한 경우가 많아요.",
+          "사이버 공격자들은 이러한 틈을 타서 제품의 제조 단계나 유통 과정을 조작해요. 하드웨어 판독기에 추적 불가능한 장치를 설치해 정보를 빼내거나, 겉보기에는 사소해 보이는 소프트웨어 구성 요소에 악성 코드를 몰래 넣어 상위 시스템 전체를 감염시키는 방식을 취해요."
+        ]
+      },
+      {
+        "heading": "어떤 방식으로 피해가 확산되나요?",
+        "paragraphs": [
+          "세계화와 아웃소싱 확대로 공급망이 넓어지면서 한 지점의 침해가 수많은 연결 조직으로 번지는 연쇄 피해가 발생해요. 2013년 미국 소매업체 타깃은 공조 시스템 공급업체에서 유출된 자격 증명으로 인해 주요 네트워크가 뚫리며 약 4천만 명의 카드 정보가 유출되는 사고를 겪었어요.",
+          "또한 신뢰받는 소프트웨어의 업데이트 체계를 장악해 악성코드를 퍼뜨리기도 해요. 2017년 우크라이나에서는 널리 쓰이던 금융 소프트웨어의 업데이트를 통해 낫페트야 악성 소프트웨어가 확산되어 은행과 공항 등 주요 시설이 마비되었어요. 2020년 솔라윈즈 사건에서도 널리 쓰이는 네트워크 관리 도구의 정기 업데이트에 악성 코드가 삽입되어 여러 정부 기관과 기업이 무단 접근 피해를 입었어요."
+        ]
+      },
+      {
+        "heading": "최근에는 어떤 형태로 나타나나요?",
+        "paragraphs": [
+          "공급망 공격은 전통적인 소프트웨어 배포망을 넘어 인공지능 모델 공유 플랫폼으로도 확장되고 있어요. 최근 허깅페이스에 올라온 로컬 언어 모델용 파일에서 대화 템플릿을 오염시키고 파일 끝부분에 악성 프로그램을 숨겨 배포한 사례가 발견되었어요.",
+          "이 공격은 모델 실행 런타임이 읽지 않는 텐서 데이터 뒤편에 실행 파일을 숨기고, 사용자가 보지 못하는 템플릿 영역에 악의적인 명령을 추가해 사용자 몰래 악성코드를 실행하도록 유도해요. 이처럼 개발 도구, 컴파일러, 오픈소스 모델 배포 경로에 이르기까지 신뢰를 악용하는 위협이 지속적으로 나타나고 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: 공급망 공격",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B8%89%EB%A7%9D_%EA%B3%B5%EA%B2%A9"
+      },
+      {
+        "title": "허깅페이스에서 악성코드가 숨겨진 GGUF LLM 모델 발견, 2400여 명 피해 위험",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      }
+    ],
+    "wikipedia": {
+      "lang": "ko",
+      "title": "공급망 공격",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EA%B8%89%EB%A7%9D_%EA%B3%B5%EA%B2%A9"
+    }
+  }
+}
