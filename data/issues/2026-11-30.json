@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "number": 5,
+  "date": "2026-11-30",
+  "collected_at": "2026-11-30T12:53:37+09:00",
+  "headline": "오늘은 보안 소식이 가장 많았어요",
+  "highlight": "보안",
+  "summary": "트렌드 6건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "hn:50689816",
+      "section": "trend",
+      "topic": "클라우드",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T02:02:54+09:00",
+      "title": "장애 조치가 잘 작동하려면 자주 사용해야 합니다",
+      "summary": "장애 조치를 자주 쓰지 않으면 방치된 환경에서 연결 만료나 방화벽 변경 등의 문제가 드러나지 않을 수 있어요. 배포와 같은 일상 작업에서 장애 조치를 활용하면 문제를 미리 발견하고 절차를 자동화하기 쉬워져요. 비상 상황이 오기 전에 통제 가능한 상태에서 결함을 파악하는 것이 안전해요.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 327,
+      "reactions": "포인트 327점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50691466",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T04:54:02+09:00",
+      "title": "Anthropic, 이론적 암호해독 분야에서 중대한 돌파구 마련",
+      "summary": "Anthropic이 이론적 암호해독 분야에서 중대한 돌파구를 마련했다고 전해졌어요. 이 결과는 11월 17일 MIT CSAIL에서 열린 Lattice Frontier Workshop에서 발표되었어요. 워크숍 주최자인 Vinod Vaikuntanathan 교수는 암호학의 미래가 기존 가정이 AI에서 살아남을 것이라는 희망에만 의존할 수는 없다고 밝혔어요.",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 298,
+      "reactions": "포인트 298점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50690043",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T02:26:09+09:00",
+      "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 자격 증명 유출",
+      "summary": "비밀번호나 암호화 보호가 없는 데이터베이스에서 약 20억 건의 자격 증명이 노출된 사실이 발견되었어요. 유출 데이터에는 이메일과 로그인 정보뿐 아니라 세션 토큰, 쿠키, 기기 정보 등이 포함되어 있었어요. 호스팅 제공업체에 보고된 뒤 공개 접근은 차단되었으며 소유자는 확인되지 않았어요.",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 207,
+      "reactions": "포인트 207점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50694426",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T10:08:47+09:00",
+      "title": "연구진, 출력 변경 없이 AI 텍스트 생성을 최대 7.5배 가속화",
+      "summary": "연구진은 루프형 언어 모델의 추론 속도를 높이는 자체 추측 디코딩 방식인 Floodgates를 제시했어요. 이 방식은 마스크 토큰 블록을 병렬로 드래프팅하도록 학습해 최대 7.5x 가속을 달성해요. 7개 모델과 5개 벤치마크 전반에서 대부분의 경우 가장 빠른 무손실 디코딩 성능을 보였어요.",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "score": 37,
+      "reactions": "포인트 37점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38088",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-11-30T08:36:50+09:00",
+      "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
+      "summary": "Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전을 이뤘다고 주장했어요. 그는 11월 17일 MIT CSAIL 비공개 워크숍의 세션명 변경과 21명으로 구성된 새 검토 그룹 출범을 근거로 들었어요. 아울러 Claude가 격자 기반 또는 관련 암호해독 기법을 진전시켰다고 전했어요.",
+      "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38083",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-11-30T06:32:40+09:00",
+      "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
+      "summary": "비밀번호 보호와 암호화가 없는 데이터베이스에서 약 20억 건의 인증 정보가 발견됐어요. 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등이 포함된 것으로 보여요. 해당 데이터베이스의 소유자와 수집 목적은 아직 확인되지 않았어요.",
+      "url": "https://news.hada.io/topic?id=38083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38080",
+      "section": "trend",
+      "topic": "클라우드",
+      "source": "GeekNews",
+      "published_at": "2026-11-30T04:49:11+09:00",
+      "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
+      "summary": "페일오버는 평소에 실제 트래픽을 옮겨 봐야 문제 발생 시 되돌릴 여유가 있을 때 결함을 발견할 수 있어요. 웜 스탠바이는 유휴 상태에서 자격 증명 만료 등으로 트래픽을 처리하지 못할 수 있으며, 액티브-액티브도 남은 환경이 전체 트래픽을 감당할 수 있는지 확인해야 해요.",
+      "url": "https://news.hada.io/topic?id=38080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50687448",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T21:51:39+09:00",
+      "title": "바이너리에서 직접 복원해 다시 빌드한 볼랜드의 DOS 컴파일러",
+      "summary": "borland-reborn 저장소는 배포된 바이너리에서 Borland 컴파일러의 소스 코드를 복원해 바이트 단위까지 똑같이 다시 빌드해요. Borland C++ 2.0의 22개 실행 파일 등을 복원했으며 실제 이름과 주석을 추가해 가독성도 높였어요. 컴파일러 수정을 지원하는 모딩 빌드도 제공하며 학습 및 보존 목적으로 공개되었어요.",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "score": 206,
+      "reactions": "포인트 206점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50689903",
+      "section": "trend",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T02:12:02+09:00",
+      "title": "TrojanMaxxing: 가중치 공간 프로그래밍을 활용한 VLM 백도어 원샷 주입",
+      "summary": "TrojanMaxxing은 가중치 공간 프로그래밍을 통해 VLM에 백도어를 심는 새로운 전략이에요. Claude Opus 5.5와 Mythos 5.2 에이전트가 훈련이나 최적화 없이 가중치를 직접 편집하고 시각적 트리거를 설계해요. 이 공격은 정상 정확도를 유지하면서 콘텐츠 중재에서 93%~100%, OCR에서 78%~100%의 공격 성공률을 달성했어요.",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 203,
+      "reactions": "포인트 203점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50692592",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T06:48:10+09:00",
+      "title": "로봇 학습의 종말과 마지막 연구 과제",
+      "summary": "로봇 학습은 모방 학습 기반 사전 훈련과 시뮬레이션 내 강화학습이라는 LLM의 전철을 밟고 있어요. 연구진은 실세계, 전통적 시뮬레이션, 실세계를 잇는 강화학습 스택 구축을 핵심 과제로 보고 있어요. 코딩 에이전트를 통한 전통적 시뮬레이터 개선 등이 격차를 줄이는 유력한 접근법으로 꼽혀요.",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "score": 52,
+      "reactions": "포인트 52점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "failover",
+    "title": "장애 조치",
+    "summary": "장애 조치는 시스템에 문제가 생겼을 때 예비 시스템으로 업무를 넘겨 중단을 막는 기능이에요.",
+    "read_minutes": 2,
+    "points": [
+      "장애 발생 시 예비 시스템으로 자동 전환해 가용성을 높여요.",
+      "사람이 수동 전환하는 스위치오버나 복구하는 페일백도 있어요.",
+      "평소 배포나 운영 과정에서 자주 검증해야 비상시 작동해요."
+    ],
+    "sections": [
+      {
+        "heading": "장애 조치는 무엇인가요?",
+        "paragraphs": [
+          "장애 조치는 페일오버라고도 부르며 서버나 네트워크에 이상이 생겼을 때 준비된 예비 시스템으로 자동으로 전환하는 기술이에요. 높은 가용성과 신뢰성이 필요한 환경에서는 이러한 기능을 기본적으로 구축해 두어요. 시스템을 장애 이전 상태로 되돌리는 복구 작업은 페일백이라고 불러요.",
+          "상황에 따라 사람의 승인이 먼저 필요한 경우도 있어요. 이때는 관리자가 승인만 내리고 실제 전환 작업 자체는 시스템이 자동으로 처리해요. 반면 모든 과정을 사람이 직접 수동으로 전환하는 방식은 스위치오버라고 구별해서 불러요."
+        ]
+      },
+      {
+        "heading": "대기 환경에서 어떤 문제가 생기나요?",
+        "paragraphs": [
+          "오랫동안 쓰지 않고 켜두기만 한 대기 시스템은 겉보기에 정상이어도 실제 전환 시 작동하지 않을 수 있어요. 유휴 상태가 길어지면 데이터베이스 연결이 끊어지거나 네트워크 방화벽 규칙과 인증 정보가 바뀌어 조용히 먹통이 되기도 해요.",
+          "여러 환경이 동시에 트래픽을 처리하는 액티브-액티브 구조에서도 문제는 생길 수 있어요. 한쪽 환경에 문제가 생겨 트래픽이 남은 곳으로 몰렸을 때, 잔여 시스템이 폭증한 부하를 감당하지 못하고 쓰러지는 상황이 발생할 수 있어요."
+        ]
+      },
+      {
+        "heading": "안정성을 어떻게 높일 수 있나요?",
+        "paragraphs": [
+          "정기적인 소프트웨어 배포나 일상 운영에 장애 조치 절차를 결합해 평소에 자주 전환해 보는 습관이 중요해요. 트래픽을 다른 환경으로 돌려 배포를 마친 뒤 다시 되돌리는 연습을 반복하면 운영팀이 절차에 익숙해지고 자동화 수준도 높아져요.",
+          "다만 계획된 전환 연습이 예상치 못한 장애 상황의 자동 복구 기능까지 전부 검증해 주지는 못해요. 자동 장애 감지와 복구 메커니즘은 별도로 철저히 시험하여 긴급 상황에서 벌어질 문제를 미리 통제된 상태에서 찾아내야 해요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: 장애 극복 기능",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%95%A0_%EA%B7%B9%EB%B3%B5_%EA%B8%B0%EB%8A%A5"
+      },
+      {
+        "title": "장애 조치가 잘 작동하려면 자주 사용해야 합니다",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+      }
+    ],
+    "wikipedia": {
+      "lang": "ko",
+      "title": "장애 극복 기능",
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%95%A0_%EA%B7%B9%EB%B3%B5_%EA%B8%B0%EB%8A%A5"
+    }
+  }
+}
