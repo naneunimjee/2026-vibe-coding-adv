@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "number": 8,
+  "date": "2026-12-04",
+  "collected_at": "2026-12-04T06:57:32+09:00",
+  "headline": "오늘은 AI 소식이 가장 많았어요",
+  "highlight": "AI",
+  "summary": "트렌드 8건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "hn:50751730",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T05:12:29+09:00",
+      "title": "해커가 방화벽 규칙을 우회할 수 있는 21년 된 치명적인 리눅스 취약점",
+      "summary": "약 21년 된 리눅스 커널 취약점 CVE-2026-139281로 인해 원격 공격자가 방화벽 규칙을 우회할 수 있어요. 조작된 IPv6 패킷을 보내 Netfilter의 연결 추적을 오분류하게 만들어 제한된 서비스에 접근할 수 있어요. 여러 커널 버전에서 수정되었으며, Red Hat은 패치 전까지 IPv6 비활성화를 권장해요.",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "score": 32,
+      "reactions": "포인트 32점",
+      "importance": 5
+    },
+    {
+      "id": "hn:50744609",
+      "section": "trend",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T21:26:38+09:00",
+      "title": "Cloudflare, 2027년에 완전한 양자 내성 체계 구축 계획",
+      "summary": "Cloudflare는 당초 2029년까지 완료하려던 완전한 양자 내성 암호 전환 계획을 2027년으로 2년 앞당겼어요. AI 연구 가속과 정부 기관의 공동 성명 등을 고려해 암호화에 이어 인증 체계 전환도 서두르고 있어요. 2027년 초에 첫 MTC 발급과 함께 양자 내성 인증 기관을 출시할 계획이에요.",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 683,
+      "reactions": "포인트 683점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50748168",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T01:22:57+09:00",
+      "title": "오픈 웨이트 모델은 얼마나 뒤처져 있는가",
+      "summary": "주요 플래그십 오픈 웨이트 모델들은 출시 당시 독점 모델보다 약 2~6개월 뒤처져 있었어요. 출시 시점 기준으로 Llama 3.1 405B는 71일, DeepSeek-R1은 130일, Amazon Ergo는 175일 뒤처졌어요.",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 395,
+      "reactions": "포인트 395점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50747624",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T00:52:34+09:00",
+      "title": "MiniMax-M4, 오픈 가중치 네이티브 멀티모달 MoE 모델",
+      "summary": "MiniMax가 총 2.74T 파라미터와 1M 토큰 컨텍스트 창을 갖춘 오픈 가중치 멀티모달 MoE 모델 MiniMax-M4를 발표했어요. 이 모델은 토큰당 66B 활성 파라미터로 동작하며 가중치는 곧 공개될 예정이에요. MSA2와 MFlashKV를 통해 캐시를 SSD로 오프로드하며 긴 코딩과 에이전트 작업에서 경쟁력 있는 성능을 보여줘요.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 349,
+      "reactions": "포인트 349점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50750276",
+      "section": "trend",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T03:29:02+09:00",
+      "title": "Tailscale v1.106의 포스트 양자 키 교환",
+      "summary": "Tailscale이 v1.106 클라이언트에서 포스트 양자 암호 전환의 첫 단계로 프로토콜을 변경했어요. v1.106 이상 기기 간에는 표준 WireGuard에 임시 ML-KEM-768을 결합한 하이브리드 핸드셰이크를 자동으로 사용해요. 두 암호 중 하나만 안전해도 트래픽이 보호되어 향후 발생할 공격을 막아줘요.",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 198,
+      "reactions": "포인트 198점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50751970",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T05:30:54+09:00",
+      "title": "단일 RTX 4090 환경에서의 미수정 748B DeepSeek-v4.1-Flash 구동",
+      "summary": "단일 RTX 4090 환경에서 원본 그대로의 748B DeepSeek-v4.1-Flash 모델 추론 성능을 측정했어요. 애니메이션 SVG 생성 작업에서는 디코드 중 초당 평균 78.76개 토큰을 처리했어요. 127,993개 토큰의 로그 데이터에서 세 값을 찾는 테스트도 완료했어요.",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 41,
+      "reactions": "포인트 41점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50749041",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T02:15:40+09:00",
+      "title": "사전 컴파일과 집합론 기반의 TS 유효성 검사기 ArkType 3.0 출시",
+      "summary": "ArkType 3.0이 정식 출시되었어요. 새 플러그인을 통해 빌드 시 각 정의를 사전 컴파일하며, 벤치마크 결과 Zod 4 대비 중앙값 기준 15배 빠른 속도를 기록했어요. 또한 자체 집합론을 적용해 제약 조건을 정규화하고 유니언 식별 및 중복 검사를 자동으로 최적화해요.",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "score": 27,
+      "reactions": "포인트 27점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38323",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-04T04:43:42+09:00",
+      "title": "오픈 웨이트 모델은 독점 모델보다 얼마나 뒤처져 있을까",
+      "summary": "주요 오픈 웨이트 모델은 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록했어요. 12월 3일 기준 폐쇄형 선두인 Claude Fable 5.2는 368점, 오픈 웨이트 선두인 Kimi K3.1 Pro는 337점이었어요. 성능 비교에는 Artificial Analysis Progress Index v1을 사용했어요.",
+      "url": "https://news.hada.io/topic?id=38323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38318",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-04T03:38:49+09:00",
+      "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
+      "summary": "MiniMax M4는 텍스트와 이미지, 동영상을 입력받는 MoE 모델로 100만 토큰 컨텍스트를 지원해요. 전체 파라미터는 2조 7,400억 개이며 토큰당 활성 파라미터는 660억 개예요. API와 M Plan, MiniMax Code에서 이용할 수 있고 모델 가중치는 추후 공개될 예정이에요.",
+      "url": "https://news.hada.io/topic?id=38318&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38316",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-04T02:36:15+09:00",
+      "title": "NSA가 양자내성암호 전환을 서두르라고 촉구한 이유",
+      "summary": "NSA는 국가안보시스템 소유자, 운영자, 공급업체에 양자내성암호(PQC) 전환을 가속하라고 촉구했어요. ONCD, NSA, CISA는 AI 기업들이 현재 사용 중인 암호에 영향을 주는 발견을 공유했다고 밝혔으나 대상 알고리듬 등은 공개하지 않았어요.",
+      "url": "https://news.hada.io/topic?id=38316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50747415",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T00:40:23+09:00",
+      "title": "Adobe Acrobat Pro 2020 영구 라이선스 지원 중단 논란",
+      "summary": "TechSoup 등에서 구매한 Adobe Acrobat Pro 2020 영구 라이선스가 활성화되지 않고 만료 알림이 뜨는 오류가 발생했어요. 비영리 단체 이용자들의 불만이 이어진 가운데 Adobe 측은 자사 문제임을 인정했어요. 현재 엔지니어링 팀이 원인을 확인하며 해결책을 마련하고 있어요.",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "score": 256,
+      "reactions": "포인트 256점",
+      "importance": 2
+    },
+    {
+      "id": "hn:50752383",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T05:58:47+09:00",
+      "title": "워싱턴주 레드먼드 경찰, AI 대량 감시 시스템 비밀리 도입",
+      "summary": "레드먼드 경찰이 대중에게 제대로 알리지 않고 AXON FUSUS 기반 AI 대량 감시 시스템을 비밀리에 도입했어요. 115대 이상의 카메라를 플랫폼에 연결해 자동 번호판 인식과 AI 모니터링 기능을 운영하고 있어요. 하지만 공식 목록이나 공청회에서 이를 밝히지 않아 자체 기술 투명성 정책을 지키지 않았어요.",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "score": 60,
+      "reactions": "포인트 60점",
+      "importance": 2
+    }
+  ],
+  "study": {
+    "slug": "netfilter",
+    "title": "넷필터",
+    "summary": "리눅스 커널 안에서 패킷 필터링과 주소 변환 등을 처리하는 네트워크 프레임워크예요.",
+    "read_minutes": 3,
+    "points": [
+      "리눅스 커널 내 훅을 통해 패킷 필터링과 NAT 등을 수행해요.",
+      "테이블과 체인 기반 iptables 및 VM 기반 nftables를 써요.",
+      "연결 추적 기능이 있으며 관련 취약점 패치 적용이 필요해요."
+    ],
+    "sections": [
+      {
+        "heading": "넷필터는 무엇인가요",
+        "paragraphs": [
+          "넷필터는 리눅스 커널에서 네트워크 관련 동작을 처리할 수 있도록 지원하는 프레임워크예요. 패킷 필터링과 네트워크 주소 변환인 NAT, 그리고 포트 변환 기능을 제공하여 트래픽의 방향을 지정하거나 원치 않는 접근을 차단해요. 리눅스 커널 내부에 마련된 여러 훅을 바탕으로 동작하며, 특정 커널 모듈이 네트워크 스택에 콜백 함수를 등록하도록 해줘요. 네트워크 스택을 거치는 패킷마다 등록된 함수가 호출되어 패킷을 검사하거나 수정하는 규칙이 적용돼요."
+        ]
+      },
+      {
+        "heading": "어떻게 패킷을 다루나요",
+        "paragraphs": [
+          "과거의 리눅스 도구였던 ipchains나 ipfwadm과 달리 넷필터는 패킷 제어 작업을 여러 세부 영역으로 분리해요. 패킷이 지나가는 경로의 여러 훅 지점에 모듈이 연결되어 동작하는 구조예요. 전통적인 iptables 체계에서는 원시 패킷을 다루는 raw, 패킷을 수정하는 mangle, 주소를 변환하는 nat, 방화벽 역할을 하는 filter 같은 테이블을 제공해요. 이 테이블들은 INPUT, OUTPUT, FORWARD 등 정해진 체인 안에서 규칙을 실행하며 트래픽을 정교하게 제어해요."
+        ]
+      },
+      {
+        "heading": "어떤 도구와 변화가 있나요",
+        "paragraphs": [
+          "유저스페이스 도구로는 iptables 외에도 바이트코드 기반 가상 머신을 커널에 탑재한 nftables가 새롭게 활용돼요. nftables는 프로토콜별 중복 코드를 줄이고 원자적 규칙 수정을 지원해요. 또한 패킷 조각 모음과 연결 추적 기능도 핵심 서브시스템으로 포함되어 있어요. 최근에는 IPv6 패킷 재조합 과정의 계산 오류로 인해 연결 추적 정보가 왜곡되어 방화벽을 우회할 수 있는 보안 문제가 지적되기도 했으므로 최신 커널 업데이트가 권장돼요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Netfilter",
+        "url": "https://en.wikipedia.org/wiki/Netfilter"
+      },
+      {
+        "title": "해커가 방화벽 규칙을 우회할 수 있는 21년 된 치명적인 리눅스 취약점",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Netfilter",
+      "url": "https://en.wikipedia.org/wiki/Netfilter"
+    }
+  }
+}
