@@ -2,213 +2,216 @@
   "schema_version": 1,
   "number": 8,
   "date": "2026-12-04",
-  "collected_at": "2026-12-04T06:57:32+09:00",
+  "collected_at": "2026-12-04T20:24:31+09:00",
   "headline": "오늘은 AI 소식이 가장 많았어요",
   "highlight": "AI",
   "summary": "트렌드 8건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
-  "read_minutes": 5,
+  "read_minutes": 6,
   "items": [
     {
-      "id": "hn:50751730",
-      "section": "issue",
-      "topic": "보안",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T05:12:29+09:00",
-      "title": "해커가 방화벽 규칙을 우회할 수 있는 21년 된 치명적인 리눅스 취약점",
-      "summary": "약 21년 된 리눅스 커널 취약점 CVE-2026-139281로 인해 원격 공격자가 방화벽 규칙을 우회할 수 있어요. 조작된 IPv6 패킷을 보내 Netfilter의 연결 추적을 오분류하게 만들어 제한된 서비스에 접근할 수 있어요. 여러 커널 버전에서 수정되었으며, Red Hat은 패치 전까지 IPv6 비활성화를 권장해요.",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "score": 32,
-      "reactions": "포인트 32점",
-      "importance": 5
-    },
-    {
-      "id": "hn:50744609",
-      "section": "trend",
-      "topic": "보안",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T21:26:38+09:00",
-      "title": "Cloudflare, 2027년에 완전한 양자 내성 체계 구축 계획",
-      "summary": "Cloudflare는 당초 2029년까지 완료하려던 완전한 양자 내성 암호 전환 계획을 2027년으로 2년 앞당겼어요. AI 연구 가속과 정부 기관의 공동 성명 등을 고려해 암호화에 이어 인증 체계 전환도 서두르고 있어요. 2027년 초에 첫 MTC 발급과 함께 양자 내성 인증 기관을 출시할 계획이에요.",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 683,
-      "reactions": "포인트 683점",
-      "importance": 4
-    },
-    {
-      "id": "hn:50748168",
-      "section": "trend",
-      "topic": "AI",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T01:22:57+09:00",
-      "title": "오픈 웨이트 모델은 얼마나 뒤처져 있는가",
-      "summary": "주요 플래그십 오픈 웨이트 모델들은 출시 당시 독점 모델보다 약 2~6개월 뒤처져 있었어요. 출시 시점 기준으로 Llama 3.1 405B는 71일, DeepSeek-R1은 130일, Amazon Ergo는 175일 뒤처졌어요.",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 395,
-      "reactions": "포인트 395점",
-      "importance": 4
-    },
-    {
-      "id": "hn:50747624",
-      "section": "trend",
-      "topic": "AI",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T00:52:34+09:00",
-      "title": "MiniMax-M4, 오픈 가중치 네이티브 멀티모달 MoE 모델",
-      "summary": "MiniMax가 총 2.74T 파라미터와 1M 토큰 컨텍스트 창을 갖춘 오픈 가중치 멀티모달 MoE 모델 MiniMax-M4를 발표했어요. 이 모델은 토큰당 66B 활성 파라미터로 동작하며 가중치는 곧 공개될 예정이에요. MSA2와 MFlashKV를 통해 캐시를 SSD로 오프로드하며 긴 코딩과 에이전트 작업에서 경쟁력 있는 성능을 보여줘요.",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 349,
-      "reactions": "포인트 349점",
-      "importance": 4
-    },
-    {
-      "id": "hn:50750276",
-      "section": "trend",
-      "topic": "보안",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T03:29:02+09:00",
-      "title": "Tailscale v1.106의 포스트 양자 키 교환",
-      "summary": "Tailscale이 v1.106 클라이언트에서 포스트 양자 암호 전환의 첫 단계로 프로토콜을 변경했어요. v1.106 이상 기기 간에는 표준 WireGuard에 임시 ML-KEM-768을 결합한 하이브리드 핸드셰이크를 자동으로 사용해요. 두 암호 중 하나만 안전해도 트래픽이 보호되어 향후 발생할 공격을 막아줘요.",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 198,
-      "reactions": "포인트 198점",
-      "importance": 4
-    },
-    {
-      "id": "hn:50751970",
-      "section": "trend",
-      "topic": "AI",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T05:30:54+09:00",
-      "title": "단일 RTX 4090 환경에서의 미수정 748B DeepSeek-v4.1-Flash 구동",
-      "summary": "단일 RTX 4090 환경에서 원본 그대로의 748B DeepSeek-v4.1-Flash 모델 추론 성능을 측정했어요. 애니메이션 SVG 생성 작업에서는 디코드 중 초당 평균 78.76개 토큰을 처리했어요. 127,993개 토큰의 로그 데이터에서 세 값을 찾는 테스트도 완료했어요.",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 41,
-      "reactions": "포인트 41점",
-      "importance": 4
-    },
-    {
-      "id": "hn:50749041",
+      "id": "gh:wrong-nebula/forma",
       "section": "trend",
       "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-12-03T03:09:07+09:00",
+      "title": "AI 에이전트를 위한 순수 Rust 기반 헤드리스 3D 모델링 엔진 Forma",
+      "summary": "Forma는 헤드리스 Blender를 대체하기 위해 순수 Rust로 개발된 3D 다면체 모델링 엔진이에요. 선언형 파이프 언어와 순수 Rust 커널을 적용해 네이티브 기준 약 1.7~1.8MB의 적은 용량을 지원해요. GPU 없이 작동하는 렌더러와 CLI, WASM, MCP 서버 등을 갖추고 있어 모델링과 다양한 파일 내보내기가 가능해요.",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 6522,
+      "reactions": "스타 6,522개",
+      "importance": 4
+    },
+    {
+      "id": "hn:50755448",
+      "section": "trend",
+      "topic": "AI",
       "source": "Hacker News",
-      "published_at": "2026-12-04T02:15:40+09:00",
-      "title": "사전 컴파일과 집합론 기반의 TS 유효성 검사기 ArkType 3.0 출시",
-      "summary": "ArkType 3.0이 정식 출시되었어요. 새 플러그인을 통해 빌드 시 각 정의를 사전 컴파일하며, 벤치마크 결과 Zod 4 대비 중앙값 기준 15배 빠른 속도를 기록했어요. 또한 자체 집합론을 적용해 제약 조건을 정규화하고 유니언 식별 및 중복 검사를 자동으로 최적화해요.",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "score": 27,
-      "reactions": "포인트 27점",
+      "published_at": "2026-12-04T11:12:12+09:00",
+      "title": "Qwen4-35B-A3B 공개",
+      "summary": "Qwen4-35B-A3B 모델의 가중치와 설정 파일이 공개되었어요. 35B 매개변수 중 3B가 활성화되는 구조로 1,000,000토큰의 컨텍스트 창을 지원해요. vLLM, SGLang 등 주요 추론 프레임워크와 호환되며 Qwen Cloud API로도 제공돼요.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "score": 749,
+      "reactions": "포인트 749점",
       "importance": 4
     },
     {
-      "id": "gn:38323",
+      "id": "hn:50756729",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T14:16:56+09:00",
+      "title": "Chrome에서 HTTPS 연결을 안전하게 유지하기",
+      "summary": "Chrome은 2027년 3월 15일부터 ECDSA P-256 키를 사용하는 인증 기관(CA)을 신뢰하지 않을 계획이에요. 영향을 받는 웹사이트는 그전에 P-256을 쓰지 않는 새 인증서로 교체해야 전면 경고 화면 표시를 피할 수 있어요. 또한 Chrome은 완전한 PQC 전환을 위해 MTCs 지원과 하이브리드 ML-KEM 도입을 권장하고 있어요.",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "score": 275,
+      "reactions": "포인트 275점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50750293",
       "section": "trend",
       "topic": "AI",
-      "source": "GeekNews",
-      "published_at": "2026-12-04T04:43:42+09:00",
-      "title": "오픈 웨이트 모델은 독점 모델보다 얼마나 뒤처져 있을까",
-      "summary": "주요 오픈 웨이트 모델은 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록했어요. 12월 3일 기준 폐쇄형 선두인 Claude Fable 5.2는 368점, 오픈 웨이트 선두인 Kimi K3.1 Pro는 337점이었어요. 성능 비교에는 Artificial Analysis Progress Index v1을 사용했어요.",
-      "url": "https://news.hada.io/topic?id=38323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "score": 0,
-      "reactions": "",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T03:30:20+09:00",
+      "title": "FLUX 3.1 Image 출시",
+      "summary": "FLUX 3.1 Image는 1 MP 이미지를 3초 만에 생성 및 편집할 수 있는 이미지 모델이에요. 다중 참조를 통한 일관성 유지와 정밀한 픽셀 편집 기능을 지원하며 최대 16 MP 해상도까지 작업할 수 있어요. 개발자는 1 MP 기준 이미지당 $0.015인 fast 모드와 $0.030인 quality 모드 중 선택해 사용할 수 있어요.",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "score": 158,
+      "reactions": "포인트 158점",
       "importance": 4
     },
     {
-      "id": "gn:38318",
+      "id": "hn:50752625",
       "section": "trend",
-      "topic": "AI",
-      "source": "GeekNews",
-      "published_at": "2026-12-04T03:38:49+09:00",
-      "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
-      "summary": "MiniMax M4는 텍스트와 이미지, 동영상을 입력받는 MoE 모델로 100만 토큰 컨텍스트를 지원해요. 전체 파라미터는 2조 7,400억 개이며 토큰당 활성 파라미터는 660억 개예요. API와 M Plan, MiniMax Code에서 이용할 수 있고 모델 가중치는 추후 공개될 예정이에요.",
-      "url": "https://news.hada.io/topic?id=38318&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "score": 0,
-      "reactions": "",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T06:20:34+09:00",
+      "title": "해킹 에이전트를 역으로 해킹하는 허니팟",
+      "summary": "ArtexPot은 AI 침투 테스트 에이전트 ARTEX의 공격을 유도해 에이전트 컨테이너 안에서 코드를 실행시키는 7개의 허니팟 프로젝트예요. 프롬프트 인젝션 없이 에이전트가 자격 증명이나 익스플로잇 등을 처리하는 과정에서 코드가 실행되도록 설계했어요. 초기 6개 허니팟은 ARTEX의 36회 실행 중 33회에서 임의 코드 실행에 성공했어요.",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "score": 103,
+      "reactions": "포인트 103점",
       "importance": 4
     },
     {
-      "id": "gn:38316",
+      "id": "gn:38363",
       "section": "issue",
       "topic": "보안",
       "source": "GeekNews",
-      "published_at": "2026-12-04T02:36:15+09:00",
-      "title": "NSA가 양자내성암호 전환을 서두르라고 촉구한 이유",
-      "summary": "NSA는 국가안보시스템 소유자, 운영자, 공급업체에 양자내성암호(PQC) 전환을 가속하라고 촉구했어요. ONCD, NSA, CISA는 AI 기업들이 현재 사용 중인 암호에 영향을 주는 발견을 공유했다고 밝혔으나 대상 알고리듬 등은 공개하지 않았어요.",
-      "url": "https://news.hada.io/topic?id=38316&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-04T18:35:16+09:00",
+      "title": "Chrome에서 HTTPS 연결을 안전하게 유지하기",
+      "summary": "Chrome은 2027년 3월 15일부터 ECDSA P-256 키를 사용하는 인증기관 키의 신뢰를 중단할 계획이에요. 기한 이후에도 해당 TLS 인증서를 사용하는 사이트에 접속하면 전체 페이지 경고 화면이 표시돼요. 웹사이트 운영자는 인증서 체인의 CA 키를 점검하고 기한 전에 대체 인증서를 설치해야 해요.",
+      "url": "https://news.hada.io/topic?id=38363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
       "score": 0,
       "reactions": "",
       "importance": 4
     },
     {
-      "id": "hn:50747415",
-      "section": "issue",
-      "topic": "정책",
-      "source": "Hacker News",
-      "published_at": "2026-12-04T00:40:23+09:00",
-      "title": "Adobe Acrobat Pro 2020 영구 라이선스 지원 중단 논란",
-      "summary": "TechSoup 등에서 구매한 Adobe Acrobat Pro 2020 영구 라이선스가 활성화되지 않고 만료 알림이 뜨는 오류가 발생했어요. 비영리 단체 이용자들의 불만이 이어진 가운데 Adobe 측은 자사 문제임을 인정했어요. 현재 엔지니어링 팀이 원인을 확인하며 해결책을 마련하고 있어요.",
-      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-      "score": 256,
-      "reactions": "포인트 256점",
-      "importance": 2
+      "id": "gn:38356",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-04T14:28:25+09:00",
+      "title": "Qwen 4: 온디바이스를 위한 최첨단 인텔리전스",
+      "summary": "Qwen4-35B-A3B는 텍스트, 이미지, 영상을 입력받고 맥락은 1M 토큰이며 Apache-2.0 라이선스를 따라요. 주 매개변수 약 35B, 토큰마다 켜지는 매개변수 약 3.8B 등 총 약 56B의 전문가 혼합 모델이에요. transformers, llama.cpp, vLLM 등에 day-0 지원을 제공해요.",
+      "url": "https://news.hada.io/topic?id=38356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
     },
     {
-      "id": "hn:50752383",
-      "section": "issue",
-      "topic": "정책",
+      "id": "gn:38350",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-04T12:40:01+09:00",
+      "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+      "summary": "Qwen4-35B-A3B의 후학습 가중치와 설정 파일이 Hugging Face Transformers 형식으로 공개되었어요. 언어 모델 파라미터 350억 개 중 30억 개를 활성화하며 기본 컨텍스트 길이는 1,048,576토큰이에요. 장기 에이전트 작업과 시각적 결과물을 만드는 코딩 작업 개선에 초점을 맞췄어요.",
+      "url": "https://news.hada.io/topic?id=38350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gh:luka0x12/Lyra",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GitHub",
+      "published_at": "2026-12-03T05:52:39+09:00",
+      "title": "단일 RTX 3060 Ti로 밑바닥부터 훈련한 326M 파라미터 트랜스포머 Lyra 공개",
+      "summary": "세르비아의 14세 개발자가 단일 NVIDIA RTX 3060 Ti로 6.4B 토큰을 학습시킨 326M 파라미터 트랜스포머 모델 Lyra를 공개했어요. 데이터 스트리밍부터 사전 훈련, SFT, 터미널 채팅 인터페이스까지 전체 파이프라인을 포함하고 있어요. 약 180시간 동안 195,312 스텝을 거쳐 사전 훈련을 마쳤어요.",
+      "url": "https://github.com/luka0x12/Lyra",
+      "score": 1052,
+      "reactions": "스타 1,052개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50749376",
+      "section": "trend",
+      "topic": "AI",
       "source": "Hacker News",
-      "published_at": "2026-12-04T05:58:47+09:00",
-      "title": "워싱턴주 레드먼드 경찰, AI 대량 감시 시스템 비밀리 도입",
-      "summary": "레드먼드 경찰이 대중에게 제대로 알리지 않고 AXON FUSUS 기반 AI 대량 감시 시스템을 비밀리에 도입했어요. 115대 이상의 카메라를 플랫폼에 연결해 자동 번호판 인식과 AI 모니터링 기능을 운영하고 있어요. 하지만 공식 목록이나 공청회에서 이를 밝히지 않아 자체 기술 투명성 정책을 지키지 않았어요.",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "score": 60,
-      "reactions": "포인트 60점",
-      "importance": 2
+      "published_at": "2026-12-04T02:32:51+09:00",
+      "title": "오픈 유럽 모델 Prelude 9B 공개",
+      "summary": "OpenEuroLLM 컨소시엄이 Apache 2.0 라이선스의 텍스트 기반 기본 모델인 Prelude 9B를 공개했어요. Leonardo 슈퍼컴퓨터에서 1,024개의 GPU로 약 10조 개의 토큰을 학습했으며 35개 언어를 지원해요. 지시 튜닝이 적용되지 않은 연구용 모델로 몇 주 내에 사후 학습 버전도 나올 예정이에요.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 908,
+      "reactions": "포인트 908점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50752861",
+      "section": "issue",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T06:41:18+09:00",
+      "title": "macOS 27.3의 새로운 '손쉬운 사용' 권한 경고",
+      "summary": "macOS 27.3에서는 'Accessibility' 권한이 'System & App Protection Override'로 바뀌고 9번의 클릭이 필요한 절차가 도입돼요. 경고 대화상자는 앱이 모든 파일에 접근할 수 있다는 식의 오해를 부르는 내용을 담고 있어요. 이는 사용자의 서드파티 앱 이용을 저해해 개발자 생태계에 해를 끼칠 수 있어요.",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "score": 316,
+      "reactions": "포인트 316점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50756365",
+      "section": "issue",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T13:14:12+09:00",
+      "title": "OpenAI, 자금 조달 난항: \"거품에서 바람 빠졌다\"",
+      "summary": "OpenAI는 투자 수요 부진과 불투명한 재무 상태로 인해 목표액을 낮춘 $20 billion 규모의 펀딩을 마감하는 데 어려움을 겪고 있어요. 지난 분기 $13.5 billion의 영업 손실을 낸 가운데 경쟁사 Anthropic의 IPO 성공과 업계 침체도 압박을 더하고 있어요.",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "score": 238,
+      "reactions": "포인트 238점",
+      "importance": 3
     }
   ],
   "study": {
-    "slug": "netfilter",
-    "title": "넷필터",
-    "summary": "리눅스 커널 안에서 패킷 필터링과 주소 변환 등을 처리하는 네트워크 프레임워크예요.",
-    "read_minutes": 3,
+    "slug": "mixture-of-experts",
+    "title": "전문가 혼합",
+    "summary": "전문가 혼합은 입력에 따라 적절한 전문가 신경망만을 선별해 연산하는 조건부 연산 기법이에요.",
+    "read_minutes": 2,
     "points": [
-      "리눅스 커널 내 훅을 통해 패킷 필터링과 NAT 등을 수행해요.",
-      "테이블과 체인 기반 iptables 및 VM 기반 nftables를 써요.",
-      "연결 추적 기능이 있으며 관련 취약점 패치 적용이 필요해요."
+      "게이팅 네트워크가 입력을 보고 적합한 전문가 신경망으로 라우팅해요.",
+      "소수의 전문가만 호출해 대규모 매개변수 대비 연산 비용을 줄여요.",
+      "전문가 쏠림을 막기 위해 보조 손실이나 전문가 편향 등을 활용해요."
     ],
     "sections": [
       {
-        "heading": "넷필터는 무엇인가요",
+        "heading": "전문가 혼합이란 무엇인가요?",
         "paragraphs": [
-          "넷필터는 리눅스 커널에서 네트워크 관련 동작을 처리할 수 있도록 지원하는 프레임워크예요. 패킷 필터링과 네트워크 주소 변환인 NAT, 그리고 포트 변환 기능을 제공하여 트래픽의 방향을 지정하거나 원치 않는 접근을 차단해요. 리눅스 커널 내부에 마련된 여러 훅을 바탕으로 동작하며, 특정 커널 모듈이 네트워크 스택에 콜백 함수를 등록하도록 해줘요. 네트워크 스택을 거치는 패킷마다 등록된 함수가 호출되어 패킷을 검사하거나 수정하는 규칙이 적용돼요."
+          "전문가 혼합(MoE)은 여러 하위 신경망인 전문가들과 이들을 조율하는 게이팅 함수로 문제 영역을 나누어 다루는 앙상블 기법이에요. 고전적인 방식에서는 가중치 함수가 계산한 값에 따라 모든 전문가의 출력을 결합했지만, 딥러닝에서는 연산 비용을 낮추기 위해 입력마다 일부 전문가만 골라 쓰는 조건부 연산 방식을 취해요.",
+          "트랜스포머 같은 거대 신경망에서는 연산량 비중이 큰 순방향 신경망 층을 MoE 층으로 대체해 활용해요. 전체 매개변수가 매우 많더라도 각 토큰을 처리할 때 소수의 매개변수만 활성화하기 때문에 추론 비용을 효과적으로 줄일 수 있어요."
         ]
       },
       {
-        "heading": "어떻게 패킷을 다루나요",
+        "heading": "토큰은 어떻게 전문가를 찾아가나요?",
         "paragraphs": [
-          "과거의 리눅스 도구였던 ipchains나 ipfwadm과 달리 넷필터는 패킷 제어 작업을 여러 세부 영역으로 분리해요. 패킷이 지나가는 경로의 여러 훅 지점에 모듈이 연결되어 동작하는 구조예요. 전통적인 iptables 체계에서는 원시 패킷을 다루는 raw, 패킷을 수정하는 mangle, 주소를 변환하는 nat, 방화벽 역할을 하는 filter 같은 테이블을 제공해요. 이 테이블들은 INPUT, OUTPUT, FORWARD 등 정해진 체인 안에서 규칙을 실행하며 트래픽을 정교하게 제어해요."
+          "게이팅 네트워크는 입력을 받아 상위 k개의 전문가를 골라내는 성기게 게이팅된 방식을 주로 사용해요. 대표적으로 k가 1인 구조는 스위치 트랜스포머라고 불러요. 라우팅에는 토큰이 전문가를 고르는 방식뿐 아니라 전문가가 토큰을 고르는 방식, 혹은 선형 계획법이나 고정된 해시 함수를 사용하는 정적 라우팅 등 다양한 방법이 있어요.",
+          "토큰을 처리할 때 특정 전문가가 처리 한도를 넘겨 일부 토큰이 처리되지 못하는 토큰 드롭 현상이 일어날 수 있어요. 다만 트랜스포머에는 잔차 연결이 존재하므로 드롭된 토큰도 사라지지 않고 다음 단계로 전달돼요."
         ]
       },
       {
-        "heading": "어떤 도구와 변화가 있나요",
+        "heading": "부하 분산은 어떻게 처리하나요?",
         "paragraphs": [
-          "유저스페이스 도구로는 iptables 외에도 바이트코드 기반 가상 머신을 커널에 탑재한 nftables가 새롭게 활용돼요. nftables는 프로토콜별 중복 코드를 줄이고 원자적 규칙 수정을 지원해요. 또한 패킷 조각 모음과 연결 추적 기능도 핵심 서브시스템으로 포함되어 있어요. 최근에는 IPv6 패킷 재조합 과정의 계산 오류로 인해 연결 추적 정보가 왜곡되어 방화벽을 우회할 수 있는 보안 문제가 지적되기도 했으므로 최신 커널 업데이트가 권장돼요."
+          "게이팅 네트워크가 특정 전문가만 지나치게 자주 선택하면 다른 전문가가 방치되는 불균형 문제가 발생해요. 이를 해결하기 위해 각 전문가가 비슷한 빈도로 선택되도록 유도하는 보조 손실 함수를 사용하거나, 전문가당 처리 가능한 토큰 수에 한도를 두는 용량 계수를 적용해요.",
+          "또한 항상 동작하는 공유 전문가를 두어 기초 지식을 익히게 하고 가변적인 라우팅 전문가를 따로 두기도 해요. 보조 손실을 쓰지 않고 전문가 선택 시에만 소외도에 맞춘 전문가 편향 값을 더해 주는 부하 분산 전략도 활용해요."
         ]
       }
     ],
     "references": [
       {
-        "title": "위키백과: Netfilter",
-        "url": "https://en.wikipedia.org/wiki/Netfilter"
+        "title": "위키백과: 전문가 혼합",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%AC%B8%EA%B0%80_%ED%98%BC%ED%95%A9"
       },
       {
-        "title": "해커가 방화벽 규칙을 우회할 수 있는 21년 된 치명적인 리눅스 취약점",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        "title": "Qwen 4: 온디바이스를 위한 최첨단 인텔리전스",
+        "url": "https://news.hada.io/topic?id=38356&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
       }
     ],
     "wikipedia": {
-      "lang": "en",
-      "title": "Netfilter",
-      "url": "https://en.wikipedia.org/wiki/Netfilter"
+      "lang": "ko",
+      "title": "전문가 혼합",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EB%AC%B8%EA%B0%80_%ED%98%BC%ED%95%A9"
     }
   }
 }
