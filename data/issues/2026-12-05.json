@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "number": 9,
+  "date": "2026-12-05",
+  "collected_at": "2026-12-05T13:01:48+09:00",
+  "headline": "오늘은 보안 소식이 가장 많았어요",
+  "highlight": "보안",
+  "summary": "트렌드 6건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "hn:50767100",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T06:25:29+09:00",
+      "title": "ECC P-256이 무력화되었다는 소식을 신뢰할 만한 출처로부터 들었습니다",
+      "summary": "NSA는 암호 시스템의 보안 위협을 이유로 양자내성암호(PQC)로의 신속한 전환을 권고했어요. 글쓴이는 신뢰할 만한 출처를 통해 ECC P-256이 무력화되었다는 소식을 전하며, 이는 매개변수가 예상보다 크게 약화되었음을 뜻한다고 설명했어요. 주요 IT 기업들과 CISA도 성명을 발표하고 인프라 업그레이드 지원에 나섰어요.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "score": 330,
+      "reactions": "포인트 330점",
+      "importance": 5
+    },
+    {
+      "id": "gn:38396",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-05T09:32:50+09:00",
+      "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+      "summary": "Bruce Schneier가 신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다고 전했어요. NSA는 새로운 발견을 이유로 양자내성암호로의 즉각적인 전환을 촉구하며 256비트 타원곡선 암호의 약화를 의심하게 만들고 있어요. 구체적인 공격 방식은 공개되지 않았으며 하이브리드 키 교환 시 IETF RFC 10024를 따르도록 권고했어요.",
+      "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 5
+    },
+    {
+      "id": "hn:50762585",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:00:11+09:00",
+      "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했는가",
+      "summary": "NSA가 타원곡선 암호(ECC)에 영향을 주는 최근 발견을 발표했어요. 이는 256-bit curves의 취약점을 LLM이 재현해 낸 것으로 NSA가 2015년부터 알았다는 추측이 제기돼요. 오랫동안 Curve25519 등을 기본으로 사용해 온 여러 서비스와 시스템이 영향을 받게 되었어요.",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 808,
+      "reactions": "포인트 808점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50764475",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T03:03:19+09:00",
+      "title": "클로드는 여전히 과거의 탈옥 익스플로잇에 취약하다",
+      "summary": "보안 연구원이 발견한 클로드의 탈옥 취약점은 Anthropic이 해결했다고 밝힌 뒤에도 동일한 프롬프트에 그대로 작동했어요. 연구원이 해당 문제를 Anthropic의 사용자 안전팀과 언론 창구에 직접 제보했으나 아무런 답변을 받지 못했어요.",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "score": 324,
+      "reactions": "포인트 324점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50767519",
+      "section": "trend",
+      "topic": "연구",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T07:01:24+09:00",
+      "title": "OpenAI의 행렬 곱셈 논문, 컴퓨터 과학의 더 어려운 난제 해결",
+      "summary": "OpenAI의 미공개 모델이 작성한 행렬 곱셈 논문에서 불리언 회로의 초선형 하한 문제를 해결한 결과가 외부 연구자들에 의해 발견되었어요. AI는 원소 고유성 문제를 풀며 수십 년간 이어진 난제를 해결했지만 사측은 이를 인지하지 못했어요. 연구자들은 이번 성과가 복잡도 이론 연구에 새로운 가능성을 제공한다고 봐요.",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "score": 111,
+      "reactions": "포인트 111점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50769076",
+      "section": "trend",
+      "topic": "연구",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T10:08:51+09:00",
+      "title": "OpenAI 수학 논문: 이국적 4차원 구면과 매끄러운 푸앵카레 추측 반증",
+      "summary": "OpenAI가 매끄러운 4차원 푸앵카레 추측을 반박하는 매끄러운 호모토피 4차원 구면을 구성했어요. 프레임화된 Khovanov 호몰로지 접합 이론으로 각 예제의 핸들 분해에 1-핸들과 3-핸들이 모두 필요함을 보였어요. 열린 좌표구를 제거해 표준 4차원 구면에 매끄럽게 매립되지 않는 이국적 콤팩트 4차원 공을 얻었어요.",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "score": 94,
+      "reactions": "포인트 94점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50768834",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T09:32:42+09:00",
+      "title": "요청하지 않았는데 스스로 새로운 발견을 해낸 나의 OpenAI Dot",
+      "summary": "작성자의 OpenAI Dot이 별도 요청 없이도 A(32,12,15)에 대한 633단어 코드를 찾아냈어요. Dot은 자체 호스팅 연산을 활용해 Drake Stapleton의 630단어 코드를 스스로 개선했다고 밝혔어요. 작성자가 이를 직접 재구성해 검증한 결과 주장대로 A(32,12,15)≥633임이 확인되었어요.",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 297,
+      "reactions": "포인트 297점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50762625",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:03:19+09:00",
+      "title": "Rust 기반 문서 변환 도구 Weavon 공개",
+      "summary": "Weavon은 9.26 MB 크기의 Rust로 작성된 문서 변환 도구로, Pandoc 3.13과 99.93%의 호환성을 제공해요. TeX 설치 없이 자체 엔진으로 PDF를 생성하며, 기존 도구 및 환경과 쉽게 연동할 수 있어요. 또한 LLM 및 RAG 문서 전처리, 문서 간 차이 비교 등 다양한 네이티브 기능을 함께 지원해요.",
+      "url": "https://github.com/weavon/weavon",
+      "score": 240,
+      "reactions": "포인트 240점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50761885",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T00:12:21+09:00",
+      "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
+      "summary": "Wax는 WebAssembly를 직접 작성하는 개발자를 위해 Rust와 유사한 문법을 제공하는 도구예요. WebAssembly 텍스트 및 바이너리 포맷과 Wax 간의 양방향 변환을 지원하며 자체 타입 검사기와 포매터를 갖췄어요. wasm_of_ocaml 런타임의 방대한 코드를 개선하고자 개발되었으며 다양한 에디터 도구도 함께 지원해요.",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "score": 188,
+      "reactions": "포인트 188점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50763084",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:33:53+09:00",
+      "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+      "summary": "AI 도입 여부를 단순한 흑백 논리로 보지 않고 vibezero부터 vibefull까지 5단계로 분류해 적절히 선택해야 해요. 저자는 LLM이 코드를 작성하되 사람이 설계와 검토를 주도하는 vibetyping을 기본값으로 추천해요. 중요한 것은 AI 활용 여부가 아니라 인간이 설계와 코드를 깊이 이해하고 적절한 엔지니어링 판단을 내리는 것이에요.",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "score": 161,
+      "reactions": "포인트 161점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "elliptic-curve-cryptography",
+    "title": "타원곡선 암호",
+    "summary": "타원곡선 이론에 기반하여 짧은 키로도 높은 안전성을 제공하는 공개 키 암호 방식이에요.",
+    "read_minutes": 2,
+    "points": [
+      "타원곡선 위의 이산 로그 문제를 바탕으로 동작해요.",
+      "짧은 키로 RSA 수준의 안전성을 제공해 무선 환경에 적합해요.",
+      "배경 이론이 복잡하고 최근에는 양자내성암호 전환 요구도 있어요."
+    ],
+    "sections": [
+      {
+        "heading": "타원곡선 암호는 무엇인가요?",
+        "paragraphs": [
+          "타원곡선 암호는 줄여서 ECC라고 부르며 타원곡선 이론에 기반을 둔 공개 키 암호 방식이에요. 1985년에 닐 코블리츠와 빅터 밀러가 각자 독립적으로 제안했어요. 큰 정수를 소인수분해하는 데 오랜 시간이 걸린다는 점을 이용한 초기 공개 키 암호와 달리, ECC는 타원곡선에서 특정 점에 대한 무작위 이산 로그를 구하기 어렵다는 성질을 바탕으로 설계되었어요.",
+          "암호화에 쓰는 타원곡선은 특정한 방정식을 만족하는 점들의 모임으로 이루어져요. 이 점들의 집합은 무한 원점을 항등원으로 삼는 아벨 군을 형성하며, 이러한 수학적 구조를 통해 암호 연산을 수행해요."
+        ]
+      },
+      {
+        "heading": "왜 사용하나요?",
+        "paragraphs": [
+          "ECC가 가지는 가장 큰 장점은 RSA나 엘가말 같은 기존 공개 키 암호 방식보다 짧은 길이의 키를 쓰면서도 비슷한 수준의 안전성을 보장한다는 점이에요. 키 길이가 짧으면 처리해야 하는 데이터 전송량과 연산 부담이 크게 줄어들어요.",
+          "이런 특징 덕분에 계산 능력이나 통신 대역폭이 제한된 무선 환경에 잘 맞아서 학계와 산업계에서 많은 관심을 받았어요. OpenSSL이나 Bouncy Castle 같은 여러 오픈소스 라이브러리에서도 타원곡선 연산을 구현해 제공하고 있어요."
+        ]
+      },
+      {
+        "heading": "도입할 때 주의할 점은 무엇인가요?",
+        "paragraphs": [
+          "수학적 배경 이론이 복잡해서 실제로 안정적인 시스템을 구현하려면 암호학 분야의 전문적인 지식이 필요해요. 이 때문에 RSA에 비해 인지도가 상대적으로 낮아 산업 전반에 확산되는 속도가 다소 더뎠어요.",
+          "최근에는 ECC P-256 곡선의 안전성에 대한 의문이 제기되거나 보안 환경의 변화가 나타나고 있어요. 미국 NSA는 일부 현행 암호의 보안 약화를 이유로 양자내성암호로 전환할 것을 촉구하고 있으며, 필요한 경우 하이브리드 키 교환 방식을 쓰도록 권고하고 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: 타원곡선 암호",
+        "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9B%90%EA%B3%A1%EC%84%A0_%EC%95%94%ED%98%B8"
+      },
+      {
+        "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+        "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+      }
+    ],
+    "wikipedia": {
+      "lang": "ko",
+      "title": "타원곡선 암호",
+      "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9B%90%EA%B3%A1%EC%84%A0_%EC%95%94%ED%98%B8"
+    }
+  }
+}
