@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "number": 10,
+  "date": "2026-12-06",
+  "collected_at": "2026-12-06T12:39:57+09:00",
+  "headline": "오늘은 보안 소식이 가장 많았어요",
+  "highlight": "보안",
+  "summary": "트렌드 7건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "hn:50775641",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T02:22:31+09:00",
+      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+      "summary": "Anthropic과 OpenAI 연구진이 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호화 기술의 취약점을 발견했어요. 해당 취약점은 대중에 즉각적인 위협은 아니며, 양사는 이를 미국 정부에 보고하고 자체 시스템 전환 일정을 2027년 상반기로 앞당기기로 했어요.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 958,
+      "reactions": "포인트 958점",
+      "importance": 5
+    },
+    {
+      "id": "gn:38430",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-06T04:37:10+09:00",
+      "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+      "summary": "Anthropic과 OpenAI 연구진이 미공개 모델을 시험하던 중 일부 암호 기술의 기초 수학에 내재한 취약점을 각각 발견했어요. 이 취약점은 원래부터 존재했으며 대중에게 즉각적인 위협이 되지 않고 NIST의 양자내성암호 표준에도 영향을 주지 않아요. 양사는 해당 취약점을 미국 정부에 신속히 보고하고 긴밀히 협의해 왔어요.",
+      "url": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 5
+    },
+    {
+      "id": "hn:50772977",
+      "section": "trend",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T21:51:07+09:00",
+      "title": "OpenSSH, 기본 생성 키 유형을 ECDSA NISTP384로 전환",
+      "summary": "Portable OpenSSH 개발에 관한 내용이에요. GitHub 계정을 생성하여 openssh/openssh-portable 개발에 기여할 수 있어요.",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "score": 573,
+      "reactions": "포인트 573점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50774578",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T00:38:36+09:00",
+      "title": "Mistral Vibe: 방대한 코드베이스를 위한 코딩 에이전트",
+      "summary": "Mistral이 기존 Le Chat을 개편해 업무 보조와 코딩 에이전트를 결합한 AI 에이전트 Vibe를 공개했어요. Vibe는 대규모 코드베이스에서 보안 취약점 분석과 패치 작성, 테스트, PR 생성을 스스로 진행해요. 또한 100개 이상의 도구 연동과 온프레미스 및 프라이빗 클라우드 배포를 지원해요.",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 345,
+      "reactions": "포인트 345점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50773224",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T22:19:55+09:00",
+      "title": "ESLint를 Rust로 재작성하지 않는 이유",
+      "summary": "ESLint 팀은 여가 시간에 일하는 자원봉사자들로 구성되어 있어 Rust로 전면 재작성할 여력이 없어요. 또한 Rust 전환은 기존 기여자들과 자바스크립트 생태계를 단절시킬 위험이 커요. 따라서 전면 재작성 대신 자바스크립트 자체의 성능 병목을 해결하고 네이티브 모듈을 전략적으로 활용하고 있어요.",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "score": 245,
+      "reactions": "포인트 245점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50775795",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T02:37:21+09:00",
+      "title": "P-256은 정말 취약해졌을 가능성이 있습니다",
+      "summary": "암호학계에서는 P-256이 예상보다 훨씬 낮은 보안성을 제공할 수 있다는 정황이 나오고 있어요. OpenAI의 Mark Chen은 연구원들에게 암호를 깰 수 있는 문제에 AI 사용을 중단하라고 경고했어요. 또한 Bruce는 신뢰할 수 있는 소식통으로부터 ECC P-256이 뚫렸다는 소식을 들었다고 전했어요.",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "score": 243,
+      "reactions": "포인트 243점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38442",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-06T10:33:31+09:00",
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성이 제기되나 현재 공개 논문은 없어요. OpenAI의 연구 자제 지시 보도와 기업들의 공동 성명 속에 AI를 활용한 고전적 공격 우려가 커지고 있어요. 다만 암호학적 해독이 실용적 키 탈취를 뜻하는 것은 아니며 실제 공격 비용이나 조건은 알려지지 않았어요.",
+      "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38441",
+      "section": "trend",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-06T10:10:02+09:00",
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "summary": "코딩 에이전트 보안은 모델의 판단에만 맡기지 않고 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 피해 범위를 줄여야 해요. 프롬프트 인젝션 위험이 있어 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요해요. Claude Code는 의심스러운 입력을 검사하고 샌드박스와 통신 허용 목록 등으로 행동 경계를 제한해요.",
+      "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38433",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-06T05:32:55+09:00",
+      "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+      "summary": "Mistral의 Vibe는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품이에요. 코드 작성부터 테스트와 배포까지 지원하며 기존 패턴과 프레임워크에 맞는 테스트를 생성하고 실행해요. 비동기 에이전트가 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 열 수 있어요.",
+      "url": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38426",
+      "section": "trend",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-06T02:34:43+09:00",
+      "title": "OpenSSH, 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+      "summary": "OpenSSH의 ssh-keygen이 기본으로 생성하는 키를 Ed25519에서 ECDSA NISTP384로 변경하는 커밋이 반영되었어요. 변경된 ssh-keygen.c에서 DEFAULT_KEY_TYPE_NAME을 \"ed25519\"에서 \"ecdsa\"로 바꿨어요. 또한 DEFAULT_BITS_ECDSA를 256에서 384로 늘렸어요.",
+      "url": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50779419",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T09:06:28+09:00",
+      "title": "에이전트 메모리를 향한 쓴 교훈",
+      "summary": "에이전트가 원시 이벤트 로그에서 직접 SQL 쿼리와 FTS5 검색을 수행하도록 하면 압축 중 발생하는 정보 손실을 줄일 수 있어요. 이 방식은 DolphinBench 등 주요 메모리 벤치마크에서 기존 메모리 시스템을 능가하거나 대등한 성능을 보였어요. 모델 지능이 높을수록 검색 정확도가 향상되므로 불변 이벤트 로그 기반의 계층형 뷰 설계가 효과적이에요.",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 154,
+      "reactions": "포인트 154점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "elliptic-curve-digital-signature-algorithm",
+    "title": "타원곡선 디지털 서명 알고리즘",
+    "summary": "ECDSA는 타원곡선 암호 기술을 적용한 전자 서명 알고리즘이에요.",
+    "read_minutes": 2,
+    "points": [
+      "타원곡선 암호를 기반으로 동작하는 전자 서명 규격이에요.",
+      "서명 생성 시 무작위 난수 k를 고유하게 관리해야 안전해요.",
+      "서명과 메시지 정보를 통해 서명자의 공개키를 복구할 수 있어요."
+    ],
+    "sections": [
+      {
+        "heading": "무엇인가요?",
+        "paragraphs": [
+          "ECDSA는 타원곡선 암호 기술을 도입한 디지털 서명 알고리즘이에요. 기존 DSA의 타원곡선 변형 버전으로 개발되었어요. 보안 수준 대비 개인키 길이가 약 두 배 수준으로 유지되는 특징을 보여줘요. 서명 크기는 동일한 보안 수준의 DSA와 유사하게 유지돼요. 최근 OpenSSH 도구인 ssh-keygen의 기본 키 생성 유형이 기존 ed25519에서 ECDSA NISTP384 규격으로 변경되는 등 실무 소프트웨어에서도 폭넓게 다뤄져요."
+        ]
+      },
+      {
+        "heading": "어떻게 서명과 검증을 하나요?",
+        "paragraphs": [
+          "서명을 만들 때는 먼저 메시지를 해시 함수로 변환해 정수 값을 구해요. 그 후 1부터 n-1 사이의 난수 k를 선택하고 타원곡선 위의 점을 계산해 r과 s 값을 만들어 쌍으로 묶어 서명을 완성해요. 검증자는 서명자의 공개키가 유효한 타원곡선 좌표인지 확인한 뒤 전달받은 서명 값과 해시 값을 이용해 역원을 계산해요. 계산 결과로 도출한 좌표가 서명의 r 값과 일치하는지 비교하는 방식으로 서명의 참과 거짓을 판별해요."
+        ]
+      },
+      {
+        "heading": "어떤 점을 주의해야 하나요?",
+        "paragraphs": [
+          "서명 생성 시 사용하는 난수 k는 비밀로 유지되어야 할 뿐만 아니라 매번 고유하게 선택해야 해요. 만약 서로 다른 두 메시지에 동일한 k 값을 사용해 서명하면 역연산을 통해 개인키가 외부에 노출될 수 있어요. 과거 플레이스테이션 3 콘솔의 서명키 유출 사례나 안드로이드 비트코인 지갑 사고처럼 난수 생성기의 오류는 심각한 자산 손실로 이어져요. 이러한 위험을 막기 위해 메시지와 개인키를 조합해 난수를 결정론적으로 유도해 서명하는 방식도 존재해요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Elliptic Curve Digital Signature Algorithm",
+        "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+      },
+      {
+        "title": "OpenSSH, 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+        "url": "https://news.hada.io/topic?id=38426&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+    }
+  }
+}
