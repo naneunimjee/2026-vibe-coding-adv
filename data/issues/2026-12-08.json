@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "number": 12,
+  "date": "2026-12-08",
+  "collected_at": "2026-12-08T16:59:27+09:00",
+  "headline": "오늘은 개발 도구 소식이 가장 많았어요",
+  "highlight": "개발 도구",
+  "summary": "트렌드 8건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 6,
+  "items": [
+    {
+      "id": "hn:50800677",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T06:06:26+09:00",
+      "title": "리눅스 커널 4.11 이후 버전에서 비특권 사용자의 TCP 포트 가로채기 취약점 발견",
+      "summary": "리눅스 커널 TCP 구현에서 비특권 사용자가 다른 사용자의 포트와 트래픽을 가로챌 수 있는 CVE-2026-143532 취약점이 보고되었어요. 0.0.0.0에서 리슨 중인 TCP 포트가 영향을 받으며, v4.11부터 v7.4-rc3까지 패치되지 않은 커널에 모두 적용돼요. 최신 커널 업데이트가 권장되며 관련 수정 패치가 지원 버전들에 배포되었어요.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 570,
+      "reactions": "포인트 570점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50800830",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T06:20:41+09:00",
+      "title": "조작된 IPv6 패킷으로 방화벽 우회를 허용하는 21년 된 리눅스 커널 취약점 발견",
+      "summary": "리눅스 커널의 IPv6 연결 추적 하위 시스템에서 상태 저장 방화벽 규칙을 우회할 수 있는 취약점이 공개되었어요. 조작된 IPv6 확장 헤더로 오프셋이 0으로 래핑되며 차단된 서비스에 트래픽이 도달할 수 있어요. 커널 2.6.15부터 7.3.x 버전까지 영향을 받아 즉각적인 패치 업그레이드가 권장돼요.",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "score": 249,
+      "reactions": "포인트 249점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50803168",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T10:32:55+09:00",
+      "title": "Zoom의 커스텀 비디오 코덱에서 발견된 미패치 제로데이 RCE 취약점",
+      "summary": "작성자가 Zoom의 커스텀 H.264 비디오 디코더에서 버퍼 오버플로를 유발해 악성 셸코드를 실행할 수 있는 취약점을 발견했어요. 하지만 Zoom은 인코딩 전 스트림 검사를 이유로 보고서를 닫고 문제를 수정하지 않았어요. 이 취약점은 작성 시점 기준 Android, Linux, MacOS, Windows 최신 버전에 여전히 남아 있어요.",
+      "url": "https://mrbruh.com/zoom/",
+      "score": 170,
+      "reactions": "포인트 170점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38583",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-08T11:31:28+09:00",
+      "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+      "summary": "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281로 인해 상태 기반 방화벽 규칙을 우회할 수 있어요. 심각도는 CVSS 9.1이며 커널 2.6.15~7.3.x가 영향 범위에 해당해요. 작성 시점에 공개 개념 증명이나 실제 악용 보고는 없어요.",
+      "url": "https://news.hada.io/topic?id=38583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38571",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-08T09:31:02+09:00",
+      "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가",
+      "summary": "Oracle의 Brian Goetz가 람다 등을 사례로 Java에 새 기능을 추가할 때 검토하는 점을 짚었어요. 기존 코드를 깨뜨리거나 언어를 복잡하게 만드는 제안은 배제한다고 설명했어요. 또한 문법과 명세, 바이트코드 설계를 함께 검토하며 기존 라이브러리와의 호환성을 고려해야 한다고 전했어요.",
+      "url": "https://news.hada.io/topic?id=38571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38570",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-08T09:30:02+09:00",
+      "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+      "summary": "pg-proxy는 여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유하도록 하는 프록시예요. 트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 재사용하며 독립 실행형 바이너리나 Go 라이브러리로 쓸 수 있어요. 또한 읽기 쿼리를 복제본으로 분산해 기본 서버 부하를 줄여줘요.",
+      "url": "https://news.hada.io/topic?id=38570&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "ax:2612.11484",
+      "section": "trend",
+      "topic": "AI",
+      "source": "arXiv",
+      "published_at": "2026-12-08T01:59:01+09:00",
+      "title": "연산 제약 조건에서 모델 지능을 확장한 MiniMax-M4",
+      "summary": "총 2.74T 파라미터와 1M 토큰 컨텍스트 창을 갖춘 오픈웨이트 멀티모달 MoE 모델 MiniMax-M4가 공개되었어요. MSA2와 MFlashKV를 도입해 지연 시간 저하 없이 KV 캐시를 SSD로 오프로드하도록 설계했어요. MOPD 기반 전략으로 강화학습 역량을 통합해 코딩 및 에이전트 작업에서 우수한 성능과 추론 효율을 보여줘요.",
+      "url": "https://arxiv.org/abs/2612.11484",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gh:sai2fast/zword",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-12-07T15:58:03+09:00",
+      "title": "AI 에이전트를 위한 리버스 엔지니어링 엔진 Zword",
+      "summary": "Zword는 AI 에이전트를 위해 설계된 리버스 엔지니어링 엔진으로, 바이너리를 몇 초 만에 디컴파일해요. 단일 호출로 함수, 호출자, 의사코드를 제공하며 MCP 서버도 지원해요. 벤치마크 결과 8개 바이너리를 분석하는 데 61초가 걸렸고 최대 57MB의 메모리만 사용했어요.",
+      "url": "https://github.com/sai2fast/zword",
+      "score": 641,
+      "reactions": "스타 641개",
+      "importance": 3
+    },
+    {
+      "id": "gh:shengshu-ai/Vidu-S3",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GitHub",
+      "published_at": "2026-12-07T21:41:56+09:00",
+      "title": "Vidu S3 오픈소스 저장소: 실시간 상호작용, 편집 및 코드 기반 게이밍",
+      "summary": "Vidu S3는 실시간 상호작용과 편집 기능을 제공하는 오픈소스 저장소예요. Avatar 기능은 초상화에 립싱크와 신체 움직임을 구현하며, Editing 기능은 텍스트 프롬프트와 참조 이미지로 영상을 실시간 변환해요. 여러 소비자용 GPU 환경에서 1080p 비디오 스트리밍을 지원해요.",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "score": 473,
+      "reactions": "스타 473개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50799662",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T04:49:54+09:00",
+      "title": "코히어, 오픈 웨이트 음성 인식 모델 Transcribe 2 공개",
+      "summary": "코히어가 음성 인식 모델인 Transcribe 2와 450M 파라미터 크기의 Transcribe 2 Nano를 출시했어요. 두 모델은 단어 수준 타임스탬프와 자동 언어 감지 기능을 지원하며 개선된 추론 처리량을 제공해요. 오픈 웨이트 방식으로 Apache 2.0 라이선스로 배포되어 온디바이스나 클라우드 환경에서 직접 실행할 수 있어요.",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "score": 346,
+      "reactions": "포인트 346점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50797440",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T01:54:26+09:00",
+      "title": "GitHub에 집단적 중재 기능이 필요한 이유",
+      "summary": "GitHub의 차단 기능은 개별 계정과 조직 단위로만 적용되어 유지보수자가 LLM 스팸을 관리하는 데 한계가 있어요. 저자는 오픈소스 커뮤니티를 보호하기 위해 공유 차단 목록을 구독하고 일괄 적용할 수 있는 집단적 중재 기능 도입을 제안해요. 이를 통해 신뢰하는 유지보수자들과 협력하여 중재 결정을 효과적으로 연계할 수 있어요.",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "score": 205,
+      "reactions": "포인트 205점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50803342",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T10:55:52+09:00",
+      "title": "Postbird: Mac, Linux, Windows용 가벼운 Postgres GUI",
+      "summary": "Postbird는 TypeScript, Electrobun, Bun으로 구축된 오픈소스 PostgreSQL GUI예요. 80ms 미만의 콜드 스타트업과 약 45MB의 유휴 RAM을 사용하는 네이티브 속도를 제공해요. 프라이버시 우선 AI SQL 어시스턴트, 인라인 편집, 다중 버퍼 SQL 편집기, 실시간 모니터링 등의 기능을 지원해요.",
+      "url": "https://postbirdapp.com/",
+      "score": 53,
+      "reactions": "포인트 53점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "connection-pool",
+    "title": "커넥션 풀",
+    "summary": "커넥션 풀은 데이터베이스 연결을 미리 생성해 두고 재사용하여 오버헤드를 줄이는 기술이에요.",
+    "read_minutes": 2,
+    "points": [
+      "데이터베이스 연결을 재사용하여 생성 및 종료 오버헤드를 낮춰줘요.",
+      "과도한 풀 설정은 서버 리소스 고갈과 성능 저하를 부를 수 있어요.",
+      "클라이언트 라이브러리나 전용 프록시를 통해 관리할 수 있어요."
+    ],
+    "sections": [
+      {
+        "heading": "커넥션 풀은 무엇인가요?",
+        "paragraphs": [
+          "커넥션 풀은 클라이언트나 미들웨어가 관리하는 데이터베이스 연결 캐시를 의미해요. 데이터베이스 연결을 매번 새로 맺고 끊는 작업은 상당한 오버헤드를 유발하는데, 커넥션 풀을 두면 이미 만들어 둔 연결을 재사용해 애플리케이션의 성능과 확장성을 높일 수 있어요.",
+          "상태를 유지하는 바이너리 프로토콜 기반의 관계형 데이터베이스에서는 트랜잭션 상태나 준비된 구문을 다루기 위해 최적화된 풀 관리가 특히 중요해요. 반면 무상태 HTTP 방식을 쓰는 NoSQL 데이터베이스는 전통적인 방식의 필요성이 상대적으로 적지만, 처리량이 많은 환경에서는 연결을 재사용해 성능을 올릴 수 있어요."
+        ]
+      },
+      {
+        "heading": "설정할 때 무엇을 주의해야 하나요?",
+        "paragraphs": [
+          "커넥션 풀의 크기가 데이터베이스 서비스의 허용 한도를 넘어서면 연결 거절이나 성능 저하 같은 문제가 발생할 수 있어요. 너무 많은 연결을 할당해 두면 서버가 동시 요청을 처리하는 과정에서 자원 경쟁이 심해져 시스템 전체 지연이 커져요.",
+          "또한 유휴 연결은 네트워크 단절이나 세션 만료로 인해 끊어질 수 있으며, 이때 재연결 비용이 추가로 발생해요. 토큰 기반 인증의 만료 문제, 사설망이나 공용망에 따른 네트워크 지연, TLS 암호화 설정 누락, DNS 해석 실패 등도 연결 재사용 효율을 떨어뜨릴 수 있어서 신중하게 환경을 점검해야 해요."
+        ]
+      },
+      {
+        "heading": "클라우드와 환경마다 어떻게 쓰나요?",
+        "paragraphs": [
+          "호스팅 환경에 따라 커넥션 관리 방식이 달라져요. 호출마다 새 연결을 만들기 쉬운 서버리스 환경에서는 연결 폭주를 막기 위해 전용 프록시 도구를 도입하거나, 컨테이너 환경에서는 HikariCP 같은 라이브러리를 써서 과도한 연결 생성을 억제해요.",
+          "여러 애플리케이션 세션이 적은 수의 연결을 공유하도록 돕는 프록시 기술도 널리 쓰여요. 트랜잭션이 끝나면 연결을 풀에 반납해 다른 세션이 쓰게 만들고, 읽기 쿼리를 복제본으로 분산해 데이터베이스 부하를 줄여줄 수도 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Connection pool",
+        "url": "https://en.wikipedia.org/wiki/Connection_pool"
+      },
+      {
+        "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+        "url": "https://news.hada.io/topic?id=38570&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Connection pool",
+      "url": "https://en.wikipedia.org/wiki/Connection_pool"
+    }
+  }
+}
