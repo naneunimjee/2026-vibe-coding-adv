@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "number": 13,
+  "date": "2026-12-09",
+  "collected_at": "2026-12-09T16:26:12+09:00",
+  "headline": "오늘은 AI 소식이 가장 많았어요",
+  "highlight": "AI",
+  "summary": "트렌드 8건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 6,
+  "items": [
+    {
+      "id": "hn:50807594",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T21:57:15+09:00",
+      "title": "HashiCorp CI 시스템 관련 보안 업데이트",
+      "summary": "HashiCorp는 CI 시스템에서 확인된 무단 활동을 조사 중이며 서명 키나 배포된 릴리스가 침해된 증거는 아직 발견되지 않았다고 밝혔어요. 현재 Vault 릴리스와 리포지토리 등의 무결성 검증을 마쳤으며 추가 소프트웨어 검증을 계속 진행하고 있어요. 조사가 이어지는 동안 Terraform 등의 소프트웨어 자동 업그레이드를 피할 것을 권고했어요.",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "score": 774,
+      "reactions": "포인트 774점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38645",
+      "section": "trend",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-09T11:02:47+09:00",
+      "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위 분석 및 공동 대응 사례 공개",
+      "summary": "Searchlight Cyber의 Adam Kues 연구원이 Codex와 Daybreak 모델을 활용해 Exchange Server와 SharePoint Server의 공통 취약점 체인을 발견했어요. 코드를 공유해도 제품별 사용 방식이 달라 위험 확인이 어려웠던 문제를 다루며, 버전별 동작 비교 등 조사 작업을 AI가 맡을 영역으로 제시했어요.",
+      "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50810966",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T02:03:55+09:00",
+      "title": "Nano Banana 3 출시",
+      "summary": "Google DeepMind가 정밀 편집을 지원하는 이미지 모델 Nano Banana 3를 공개했어요. 개별 객체를 분리해 수정하거나 레이어로 나눌 수 있으며 최대 8K 업스케일링을 지원해요. Gemini 앱과 Google AI Studio를 비롯해 Adobe와 Figma 등 여러 도구에 순차적으로 적용돼요.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 996,
+      "reactions": "포인트 996점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50810882",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T01:59:41+09:00",
+      "title": "EU, '챗 컨트롤' 법안 뒷문으로 은밀히 추진",
+      "summary": "EU가 개인 통신을 대량 스캔하는 '챗 컨트롤'의 영구 도입을 추진하고 있어요. 유출된 안에 따르면 행정 당국이 법원 명령 없이도 모든 이용자의 메시지 탐지 명령을 내릴 수 있어요. 무차별 감시라는 비판과 의회의 반대에도 불구하고 당국은 입법을 강행하고 있어요.",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "score": 798,
+      "reactions": "포인트 798점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50810899",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T02:00:16+09:00",
+      "title": "2026년 AI 현황 보고서",
+      "summary": "2026년 OpenRouter의 총 토큰 사용량은 자율 에이전트의 확산과 오픈웨이트 모델의 발전으로 25배 증가했어요. 11월 기준 에이전트 API 키가 토큰의 79%를 차지했고 오픈웨이트 모델이 70% 이상의 토큰을 처리했어요. 반면 지출 측면에서는 폐쇄형 모델이 전체 비용의 약 4분의 3을 유지했어요.",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 425,
+      "reactions": "포인트 425점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50813095",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T04:19:10+09:00",
+      "title": "물리적 AI를 위한 파운데이션 모델 Vega 공개",
+      "summary": "Vega는 실제 환경 데이터를 기반으로 학습해 현장을 미터법 규모로 재구성하고 기계 위치를 정밀하게 파악해요. 기존 방식보다 빠른 피드포워드 방식으로 3D 가우시안 스플랫과 뉴럴 맵을 생성하며, GPS가 작동하지 않는 환경에서도 위치 측정이 가능해요. 맞춤형 통합 방식으로 우선 제공되며 정식 출시는 2027년 1월로 예정되어 있어요.",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 378,
+      "reactions": "포인트 378점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50806994",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T20:43:29+09:00",
+      "title": "로컬 LLM 개발의 시대가 왔을까?",
+      "summary": "작성자는 유료 모델 대신 로컬 모델인 Qwen4 35B A3B를 개발 업무에 활용해 보았어요. Qwen4는 계획 수립 속도가 빠르고 코드 생성 자체도 뒤지지 않았지만, 요구사항의 빈틈을 채우는 능력이 부족해 수정 작업이 더 많이 필요했어요. 이에 따라 계획에는 GPT를 쓰고 구현에는 Qwen4를 사용하는 방식을 대안으로 제시했어요.",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 336,
+      "reactions": "포인트 336점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50813672",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T04:57:30+09:00",
+      "title": "암호학 연구를 위한 LLM 사용 제한이 잘못된 이유",
+      "summary": "미 정부와 AI 연구소들은 LLM의 암호 분석 위험을 이유로 암호학 연구에서의 모델 사용을 제한하고 있어요. 최근 Anthropic도 암호 해독 및 관련 연구에 대한 모델 사용 제한을 발표했어요. 필자는 이러한 조치가 독립적이고 학술적인 암호학 연구를 크게 위축시키는 재앙이 될 수 있다고 지적해요.",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 310,
+      "reactions": "포인트 310점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50818064",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T12:30:24+09:00",
+      "title": "Lean 4 기반 Rust 프로그램 형식 검증 도구 Anneal",
+      "summary": "Anneal은 Rust 프로그램을 Lean 4를 통해 형식적으로 검증하는 도구예요. 프로그램과 명세, 증명을 바탕으로 검증 결과를 읽기 쉬운 영수증 형태로 제공해요. 현재 빠른 개발 단계에 있는 알파 소프트웨어로, 안전하지 않은 코드까지 검증 범위를 넓히는 것을 목표로 해요.",
+      "url": "https://github.com/google/anneal",
+      "score": 214,
+      "reactions": "포인트 214점",
+      "importance": 3
+    },
+    {
+      "id": "gh:weightspacelabs/theta",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GitHub",
+      "published_at": "2026-12-08T20:59:52+09:00",
+      "title": "신경망을 위한 파운데이션 모델 Theta",
+      "summary": "Theta는 신경망 모델 가중치를 잠재 공간으로 직접 인코딩하고 기능적 네트워크로 디코딩하는 파운데이션 모델이에요. Hugging Face의 오픈 가중치 모델 50,000개로 학습되었으며 최대 3B 파라미터 크기를 지원해요. 압축된 잠재 공간에서 모델을 비교하거나 정제할 수 있으며 기존 가중치 방식보다 빠른 최적화 성능을 보여줘요.",
+      "url": "https://github.com/weightspacelabs/theta",
+      "score": 211,
+      "reactions": "스타 211개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50814250",
+      "section": "trend",
+      "topic": "클라우드",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T05:39:37+09:00",
+      "title": "Cloudflare CLI (cf) 1.0 정식 출시",
+      "summary": "Cloudflare CLI(cf) 1.0이 정식 출시되어 기본 CLI로 권장돼요. API 스키마 기반 2,900개 이상의 명령어를 제공하며, cloudflare.config.ts 설정을 통해 타입 검사를 지원해요. Vite와 Rolldown을 기본 탑재하고 cf migrate 명령어로 Wrangler에서 쉽게 전환할 수 있어요.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "score": 155,
+      "reactions": "포인트 155점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50819079",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T15:18:25+09:00",
+      "title": "Anthropic, 암호 해독 연구 등 금지하는 새 사용 정책 공개",
+      "summary": "Anthropic의 새 정책은 실제 시스템에 널리 배포된 암호를 해독하거나 기반 수학 문제를 푸는 새 기법 개발에 Claude를 쓰는 행위를 금지해요. 취약점 악용, 무기 개발, 감시 및 선거 방해 등도 광범위하게 제한돼요. 반면 암호 학습·설계나 소유자 승인을 받은 보안 연구, 무관한 수학 연구는 계속 허용돼요.",
+      "url": "https://www.anthropic.com/legal/aup",
+      "score": 17,
+      "reactions": "포인트 17점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "3d-gaussian-splatting",
+    "title": "3차원 가우시안 스플래팅",
+    "summary": "여러 장의 2차원 사진에서 3차원 가우시안을 구성해 실시간으로 새 시점의 장면을 렌더링하는 기술이에요.",
+    "read_minutes": 3,
+    "points": [
+      "3차원 타원체 형태의 가우시안으로 공간을 표현해요.",
+      "타일 기반 래스터라이저로 GPU에서 빠르게 렌더링해요.",
+      "학습 시간이 짧고 새로운 시점의 이미지를 실시간으로 만들어요."
+    ],
+    "sections": [
+      {
+        "heading": "3차원 가우시안 스플래팅은 무엇인가요",
+        "paragraphs": [
+          "여러 장의 2차원 사진을 바탕으로 3차원 장면을 구성하고 새로운 시점의 모습을 실시간으로 그려내는 래스터라이제이션 기술이에요. 1990년대 초 등장한 볼륨 렌더링 방식인 스플래팅을 바탕으로 2023년에 실시간 방사 필드 렌더링 기법으로 새롭게 제안되었어요. 장면 데이터를 메쉬나 선 같은 표면 요소로 변환하지 않고 연속적인 볼륨 방사 필드의 특성을 유지하는 3차원 가우시안 집합으로 공간을 직접 표현해요."
+        ]
+      },
+      {
+        "heading": "어떤 원리로 동작하나요",
+        "paragraphs": [
+          "학습을 시작하기 전에 모션 복구 기법을 적용하여 카메라 위치와 회전 정보를 계산하고 초기 희소 포인트 클라우드를 구성해요. 공간을 채우는 각 가우시안은 중심 위치와 불투명도, 그리고 타원체 형상을 결정하는 크기 및 회전 행렬로 분해되는 공분산 행렬로 정의돼요. 보는 방향에 따라 달라지는 색상과 외형을 다루기 위해 구면 조화 함수를 모델링에 활용해요.",
+          "학습 단계에서는 L1 손실과 구조적 유사도 손실을 결합하여 확률적 경사 하강법으로 파라미터를 최적화해요. 그래픽 처리 장치에 맞춘 타일 기반 래스터라이저를 도입하여 가우시안의 빠른 정렬과 혼합 처리를 수행해요. 기존 밉너프360이 수십 시간의 학습 시간을 요구했던 것과 비교해 수십 분 만에 비슷한 품질로 수렴하며 실시간 화면 생성이 가능해요."
+        ]
+      },
+      {
+        "heading": "어떤 한계와 확장 기술이 있나요",
+        "paragraphs": [
+          "최적화 과정에서 가우시안이 과도하게 커지거나 길게 늘어지면서 얼룩 형태의 시각적 오류나 튀는 현상이 발생할 수 있어요. 또한 학습 단계에서 그래픽 메모리 사용량이 20기가바이트를 넘어가기도 해서 최적화가 필요해요. 그럼에도 불구하고 헥스플레인을 활용해 동적 장면을 다루는 시간적 가우시안 스플래팅이나 자율주행 센서 시뮬레이션, 메쉬 추출 기술인 슈가 등으로 널리 응용되고 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Gaussian splatting",
+        "url": "https://en.wikipedia.org/wiki/Gaussian_splatting"
+      },
+      {
+        "title": "물리적 AI를 위한 파운데이션 모델 Vega 공개",
+        "url": "https://www.nianticspatial.com/blog/vega"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Gaussian splatting",
+      "url": "https://en.wikipedia.org/wiki/Gaussian_splatting"
+    }
+  }
+}
