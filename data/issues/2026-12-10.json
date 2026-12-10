@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "number": 14,
+  "date": "2026-12-10",
+  "collected_at": "2026-12-10T19:59:53+09:00",
+  "headline": "오늘은 개발 도구 소식이 가장 많았어요",
+  "highlight": "개발 도구",
+  "summary": "트렌드 8건, 이슈 2건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "gn:38721",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-10T15:32:47+09:00",
+      "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
+      "summary": "CVE-2026-142748은 ASP.NET 런타임 컴파일 파이프라인의 코드 주입 취약점이에요. 인증 없이 조작된 요청만으로 웹 애플리케이션 권한의 코드를 실행할 수 있어요. 지원되는 Windows와 Windows Server의 .NET Framework 3.5, 4.6.2~4.7.2, 4.8, 4.8.1이 영향을 받아요.",
+      "url": "https://news.hada.io/topic?id=38721&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 5
+    },
+    {
+      "id": "gh:tiann/iDroid",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-12-09T21:52:57+09:00",
+      "title": "안드로이드에서 iOS 사용자 영역을 구동하는 iDroid",
+      "summary": "iDroid는 루트 권한이나 CPU 에뮬레이션 없이 안드로이드 기기의 arm64 CPU에서 수정되지 않은 iOS 펌웨어의 사용자 영역을 실행해요. ikernel이라는 작은 프로그램이 XNU 커널 역할을 대신하며 시스템 호출과 Mach 트랩 등을 처리해요. 앱 내에는 애플 소프트웨어가 포함되어 있지 않으며 기기에서 애플 서버를 통해 펌웨어를 직접 내려받아요.",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 3232,
+      "reactions": "스타 3,232개",
+      "importance": 4
+    },
+    {
+      "id": "hn:50826306",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T03:16:47+09:00",
+      "title": "새로운 암호가 필요한 인터넷, NSA가 선택하도록 두어서는 안 된다",
+      "summary": "AI 연구로 기존 인터넷 암호 체계의 결함이 드러나며 새로운 암호로의 전환이 요구되고 있어요. 그러나 과거 백도어 개입과 취약점 은폐 이력이 있는 NSA의 권고 목록만을 신뢰해서는 안 돼요. 전문가들은 NSA 대신 독립 암호학자들이 추천하는 더 안전한 알고리즘을 선택해야 한다고 강조해요.",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 1107,
+      "reactions": "포인트 1,107점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50823377",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T23:59:58+09:00",
+      "title": "신경망 가중치를 직접 학습한 파운데이션 모델 Theta",
+      "summary": "Theta는 Hugging Face에서 선별한 50,000개 오픈 가중치 신경망으로 학습된 3B 파라미터 기반 모델이에요. 신경망 가중치를 데이터 모달리티로 취급하여 임의의 네트워크를 잠재 임베딩으로 압축하고 다시 가중치로 복원해요. 매끄러운 잠재 공간 내에서 모델을 최적화하거나 2배 압축 상태에서 복원 및 개선하는 작업을 지원해요.",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 555,
+      "reactions": "포인트 555점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50827147",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T04:05:35+09:00",
+      "title": "GPUI, 독립된 저장소로 분리",
+      "summary": "Zed 저장소 내부에 있던 GPUI가 Apache 2.0 라이선스 하에 독립된 자체 저장소로 분리되었어요. 새로운 crates.io 릴리스와 함께 gpui.rs 웹사이트 및 코딩 에이전트를 위한 AGENTS.md도 공개되었어요. Zed와 후속작 Delta는 이제 이 독립 저장소에서 GPUI를 가져와 사용해요.",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "score": 253,
+      "reactions": "포인트 253점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50835970",
+      "section": "trend",
+      "topic": "클라우드",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T19:04:07+09:00",
+      "title": "Postgres 동기식 복제 비용을 3배로 지불하지 않아도 되는 이유",
+      "summary": "ClickHouse Managed Postgres에 대기 서버 1개 기반의 동기식 고가용성 기능이 공개 베타로 출시되었어요. 전체 엔진 대신 가벼운 WalListener 컨테이너로 WAL을 영속화하여 서버 비용을 줄였어요. 이를 통해 로컬 NVMe 기반의 빠른 속도를 유지하면서 3개 서버 수준의 내구성을 제공해요.",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "score": 7,
+      "reactions": "포인트 7점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38728",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-10T18:03:11+09:00",
+      "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+      "summary": "Neovim 0.13은 실행 중인 인스턴스 연결과 비동기 실행 및 다중 커서 기능을 확장했어요. :connect로 인스턴스와 Remote-SSH 호스트를 탐색하며, :detach!로 UI가 닫혀도 편집기를 계속 실행할 수 있어요. vim.async는 Lua 코루틴 기반 구조화된 동시성을 제공하고, 다중 커서는 사용자 동작을 여러 위치에 적용해요.",
+      "url": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38715",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-10T12:32:35+09:00",
+      "title": "GPUI, 독립 저장소로 분리",
+      "summary": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI가 독립 저장소와 crates.io 릴리스로 분리됐어요. GPU 셰이더에 데이터를 공급하는 구조로 키 입력에 한 프레임 안에 반응하도록 개발됐어요. 동일한 코드가 WebAssembly로 컴파일돼 브라우저에서도 실행되며, 채택 팀의 증가 등이 분리 계기가 됐어요.",
+      "url": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gh:facebookresearch/universal-brain",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GitHub",
+      "published_at": "2026-12-09T18:17:43+09:00",
+      "title": "Universal Brain Model: EEG, MEG, iEEG, fMRI, fNIRS를 지원하는 단일 파운데이션 모델",
+      "summary": "Universal Brain Model은 EEG, MEG, iEEG, fMRI, fNIRS를 지원하는 단일 파운데이션 모델이에요. 113k 시간 분량의 뇌 기록으로 마스킹된 신호를 재구성하고 자극을 예측하도록 사전 학습되었어요. 60개 모델을 평가한 NeuralBench의 74개 과제에서 모든 기기 부문 1위를 기록했어요.",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 818,
+      "reactions": "스타 818개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50829167",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T06:29:44+09:00",
+      "title": "Olo – BeOS의 정신을 담은 리눅스용 데스크톱",
+      "summary": "Olo는 BeOS의 윈도우 모델을 기반으로 개발된 Linux용 데스크톱 환경이에요. Claude Code나 Codex 같은 코딩 에이전트 지원 도구와 7개 타일링 레이아웃, 5가지 외형을 제공해요. 에이전트는 별도 화면에서 구조화된 컨트롤 트리를 다뤄 사용자의 마우스나 키보드 입력을 방해하지 않고 작업해요.",
+      "url": "https://olo-desktop.com/",
+      "score": 449,
+      "reactions": "포인트 449점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "write-ahead-logging",
+    "title": "로그 선행 기입",
+    "summary": "데이터 변경 사항을 적용하기 전에 로그에 먼저 기록하여 원자성과 내구성을 보장하는 기술이에요.",
+    "read_minutes": 2,
+    "points": [
+      "데이터를 수정하기 전에 변경 내용을 로그에 먼저 기록해요.",
+      "redo와 undo 정보를 저장해 예기치 못한 장애 시 복구를 도와요.",
+      "인 플레이스 갱신을 지원하여 색인 수정 부담을 줄여줘요."
+    ],
+    "sections": [
+      {
+        "heading": "무엇을 위한 기술인가요",
+        "paragraphs": [
+          "로그 선행 기입은 데이터베이스 시스템에서 원자성과 내구성을 확보하기 위해 사용하는 기술이에요. 실제 데이터베이스의 변경 사항을 디스크에 반영하기에 앞서 관련 내용을 로그에 먼저 저장하는 방식으로 동작해요. 이때 재작업에 쓰이는 redo 정보와 취소에 쓰이는 undo 정보가 모두 기록돼요. 대표적인 알고리즘으로는 널리 알려진 ARIES가 있어요."
+        ]
+      },
+      {
+        "heading": "어떻게 복구와 수정을 돕나요",
+        "paragraphs": [
+          "갑작스러운 정전으로 작업이 중간에 멈추더라도 다시 시작할 때 로그를 확인해 정상 복구를 진행할 수 있어요. 시스템은 로그를 검사하여 예정된 작업과 실제로 완료된 작업을 비교하고 부족한 처리를 마저 이어가요. 그리고 데이터베이스가 제자리에서 데이터를 갱신하는 인 플레이스 방식을 사용하도록 도와줘요. 이는 그림자 페이징 기법에 비해 색인이나 블록 목록을 수정할 필요성을 줄여주는 이점이 있어요."
+        ]
+      },
+      {
+        "heading": "실무에서는 어떻게 활용하나요",
+        "paragraphs": [
+          "이 기술은 다양한 데이터베이스 시스템에서 널리 활용되고 있어요. 몽고DB에서는 데이터 일관성과 충돌 안전성을 확보하고 아파치 HBase에서는 재난 후 복구를 지원해요. SQLite에서도 지원하며 PostgreSQL에서는 특정 시점 복구와 데이터베이스 복제 기능을 구현하는 데 쓰여요.",
+          "나아가 복제 환경에서는 WAL의 저장 작업을 분리하여 경량 컨테이너로 WAL 스트림만 기록하기도 해요. 이 방식을 쓰면 완전한 복제 서버를 여러 대 두지 않고도 적은 비용으로 다중 영역의 내구성을 확보할 수 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: 로그 선행 기입",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EA%B7%B8_%EC%84%A0%ED%96%89_%EA%B8%B0%EC%9E%85"
+      },
+      {
+        "title": "Postgres 동기식 복제 비용을 3배로 지불하지 않아도 되는 이유",
+        "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
+      }
+    ],
+    "wikipedia": {
+      "lang": "ko",
+      "title": "로그 선행 기입",
+      "url": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EA%B7%B8_%EC%84%A0%ED%96%89_%EA%B8%B0%EC%9E%85"
+    }
+  }
+}
