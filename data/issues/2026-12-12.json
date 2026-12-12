@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "number": 16,
+  "date": "2026-12-12",
+  "collected_at": "2026-12-12T21:05:14+09:00",
+  "headline": "오늘은 AI 소식이 가장 많았어요",
+  "highlight": "AI",
+  "summary": "트렌드 8건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 6,
+  "items": [
+    {
+      "id": "hn:50857431",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T03:57:48+09:00",
+      "title": "OpenAI, 플래그십 모델 GPT-6.3 Astra 공개",
+      "summary": "GPT-6.3 Astra는 코딩과 시각 디자인, 전문 엔지니어링 작업 등에서 성능이 향상된 모델이에요. 도구에 의존하지 않고 소리와 동작을 직접 인식하며, 장시간 독립적으로 작업하는 지속 모드도 도입됐어요. ChatGPT와 Codex, API를 통해 순차적으로 제공돼요.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1504,
+      "reactions": "포인트 1,504점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50852427",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T22:13:34+09:00",
+      "title": "암호학 연구자들의 성명서",
+      "summary": "Anthropic과 OpenAI가 암호 보안 조사를 위한 모델 사용에 새로운 제한을 발표했어요. 암호학 연구자들은 취약점을 찾고 개선할 수 있도록 연구 커뮤니티에 최첨단 모델 접근을 허용해 달라고 촉구했어요. 이들은 방어자를 가로막는 제한 조치가 공격자에게 유리하게 작용할 수 있다고 지적했어요.",
+      "url": "https://cryptography-letter.ai",
+      "score": 461,
+      "reactions": "포인트 461점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50859326",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T06:12:51+09:00",
+      "title": "GPT-6.3 Astra, 작업당 비용 약 4배 낮추며 Claude Fable 5.2에 1점 차로 뒤처져",
+      "summary": "OpenAI의 GPT-6.3 Astra는 인텔리전스 인덱스에서 64점을 기록해 Claude Fable 5.2에 1점 뒤진 2위에 올랐어요. 최대 노력 수준에서 작업당 비용은 6.13달러로 Claude Fable 5.2의 26.54달러 대비 약 4배 저렴해요. 반면 AA-Omniscience의 환각률은 64%로 상승했어요.",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 427,
+      "reactions": "포인트 427점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50860580",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T08:10:41+09:00",
+      "title": "Cosmopolitan v5.0 출시",
+      "summary": "Cosmopolitan Libc v5.0이 출시되었어요. errno 값을 상수로 변경하고 스레드 확장이 가능한 malloc() 및 realloc() 기능을 도입했어요. Windows를 위한 fcntl 파일 락과 진정한 vfork()를 구현하고 C11 threads API 등을 새롭게 지원해요.",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 318,
+      "reactions": "포인트 318점",
+      "importance": 4
+    },
+    {
+      "id": "gh:lostfnm/hotd0g",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GitHub",
+      "published_at": "2026-12-12T05:58:48+09:00",
+      "title": "iOS 샌드박스 탈출 취약점 hotd0g",
+      "summary": "Hotd0g는 iOS 15.0부터 27.3 (RC)까지 영향을 미치는 제로데이 샌드박스 탈출 취약점이에요. `siriactionsd`의 특정 XPC 메서드가 VCAccessSpecifier 검사를 거치지 않는 결함을 활용해요. 이를 통해 키체인 등 일부를 제외하고 `/private/var/mobile/Containers` 등의 경로를 읽고 쓸 수 있어요.",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 217,
+      "reactions": "스타 217개",
+      "importance": 4
+    },
+    {
+      "id": "hn:50855968",
+      "section": "trend",
+      "topic": "연구",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T02:12:56+09:00",
+      "title": "대규모 진화 전략: 강화학습을 넘어서는 LLM 미세조정",
+      "summary": "진화 전략(ES)을 차원 축소 없이 10억 개 매개변수 규모의 LLM 전체 매개변수 미세조정에 처음으로 성공적으로 적용했어요. ES는 지연된 보상에 대한 내성과 학습 안정성 등 여러 측면에서 기존 강화학습 구현보다 뛰어난 성능을 보였어요. 이는 역전파가 없는 새로운 사후 훈련 패러다임의 가능성을 제시해요.",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 211,
+      "reactions": "포인트 211점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50860741",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T08:26:07+09:00",
+      "title": "TensorFlow 2.22의 새로운 변경 사항",
+      "summary": "TensorFlow 2.22가 출시되어 Python 3.14 지원과 NVIDIA tensorflow-cuda13 패키지 등이 추가되었어요. 앞으로는 치명적인 버그 수정과 의존성 업데이트에만 리소스를 집중할 계획이에요. 또한 온디바이스 ML 워크로드를 위해 TensorFlow Lite 대신 LiteRT로 전환하는 것을 권장해요.",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "score": 145,
+      "reactions": "포인트 145점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38844",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-12T15:35:17+09:00",
+      "title": "Cosmopolitan Libc 5.0 출시, C/C++ 표준 호환성과 Windows 지원 개선",
+      "summary": "Linux, Windows 등에서 같은 실행 파일로 실행할 수 있는 Cosmopolitan Libc 5.0이 출시되었어요. 표준 호환성과 Windows 지원을 개선하고 EINVAL 등의 값을 컴파일 시점 상수로 변경했어요. 더불어 malloc()과 realloc()의 스레드 확장성을 개선했어요.",
+      "url": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38840",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-12T10:32:27+09:00",
+      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+      "summary": "GPT-6.3 Astra가 최대 추론 노력 설정의 Artificial Analysis Intelligence Index에서 64점으로 2위를 차지했어요. 과제당 비용은 Astra 6.13달러, Claude Fable 5.2는 26.54달러였으며 출력 토큰 사용량도 약 6분의 1이었어요. 과학 및 지식 업무에서도 강세를 보였어요.",
+      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38826",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-12T05:31:42+09:00",
+      "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+      "summary": "암호학 연구자들이 정당한 보안 연구에 최신 AI 모델을 쓸 수 있도록 악용 방지 조치 범위를 좁혀달라고 Anthropic과 OpenAI에 요청했어요. 두 회사는 미공개 모델 시험 중 암호 기술 약점을 발견해 모델 사용 제한을 강화한다고 밝혔어요. 연구자들은 현재의 제한이 안전한 암호 기술 설계와 시스템 보호에 필수적인 취약점 탐색을 방해한다고 지적했어요.",
+      "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50859578",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T06:32:56+09:00",
+      "title": "PDF의 대안, Portable Markdown",
+      "summary": ".pmd 파일은 스타일, 폰트, 이미지를 하나의 파일에 담은 마크다운 형식으로 모든 에디터에서 열 수 있어요. 포맷 자체에 페이지 레이아웃 규칙이 포함되어 기기마다 동일한 줄과 페이지로 나뉘어요. Rust로 작성된 참조 구현체 pmd를 통해 PDF, SVG, JSON 형태로 내보낼 수 있어요.",
+      "url": "https://portablemarkdown.com",
+      "score": 435,
+      "reactions": "포인트 435점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50862859",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T14:16:54+09:00",
+      "title": "TRACE Act에 대한 메모",
+      "summary": "TRACE Act는 중국 등 우려 국가가 개발한 모델 가중치를 호스팅할 때 업로드 및 다운로드 기록을 보관하도록 요구하는 법안이에요. 발의자인 Josh Gottheimer 의원은 사이버 범죄자에게 책임을 묻기 위한 조치라고 밝혔어요. 반면 본문에서는 이 법안이 Hugging Face 같은 곳에만 유리하고 행정적 부담을 더할 수 있다고 지적해요.",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "score": 149,
+      "reactions": "포인트 149점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "evolution-strategy",
+    "title": "진화 전략",
+    "summary": "돌연변이 보폭의 자기 적응을 통해 연속적인 변수 공간을 탐색하는 수치 최적화 기법이에요.",
+    "read_minutes": 3,
+    "points": [
+      "연속 결정 변수를 최적화하는 진화 연산의 한 종류예요.",
+      "돌연변이 보폭을 스스로 조절하는 자기 적응 기법을 써요.",
+      "적합도 순위에 기반해 결정론적으로 다음 세대를 선택해요."
+    ],
+    "sections": [
+      {
+        "heading": "진화 전략은 무엇인가요",
+        "paragraphs": [
+          "진화 전략은 진화 연산에 속하는 수치 최적화 기법이에요. 1960년대 초반에 처음 고안되었으며 1970년대 이후 잉고 레헨베르크와 한스 파울 슈베펠 등의 연구자들에 의해 발전했어요. 주로 연속적인 실수 변수를 최적화하기 위해 설계되었고 문제 공간과 탐색 공간이 동일하게 정의되는 경우가 많아요. 이산적인 문제나 조합 최적화 문제의 경우에는 별도의 반올림 기법이나 변형된 돌연변이를 적용해서 해결해요. 종료 조건을 만족할 때까지 세대를 반복하며 탐색을 이어가요."
+        ]
+      },
+      {
+        "heading": "어떻게 스스로 보폭을 조절하나요",
+        "paragraphs": [
+          "이 기법의 가장 큰 특징은 돌연변이 보폭 크기의 자기 적응과 이에 수반되는 공진화 구조예요. 염색체에는 여러 결정 변수 외에도 각 변수에 대응하는 돌연변이 보폭 크기가 함께 포함돼요. 교배를 위해 무작위로 부모를 고른 후, 부모의 보폭 정보를 재조합하고 변형하여 새로운 돌연변이 크기를 구해요. 그 후 이 크기를 정규분포의 표준편차 삼아 실제 결정 변수에 돌연변이를 적용해요. 결과적으로 문제 수준과 보폭 크기 수준이라는 두 가지 차원에서 탐색이 동시에 진행되며 점차 세밀한 단계로 최적점을 찾아가요."
+        ]
+      },
+      {
+        "heading": "어떤 변형과 응용 방식이 있나요",
+        "paragraphs": [
+          "다음 세대의 부모를 선택할 때는 오직 적합도 순위만을 기준으로 엄격하게 선별해요. 자손 집단에서만 부모를 고르는 방식과 부모와 자손을 합친 집단에서 선택하는 방식 등이 활용돼요. 또한 변수 간 상관관계를 제어하기 위해 공분산 행렬 적응 기법이 쓰이기도 해요. 최근 연구에서는 다중 에이전트가 협력해 보폭을 제어하는 분산 최적화 방식이 제안되었어요. 아울러 언어 모델의 파라미터 미세 조정에 적용되어 역전파 없이도 보상 지연이나 보상 해킹에 강건한 특성을 보여주었어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Evolution strategy",
+        "url": "https://en.wikipedia.org/wiki/Evolution_strategy"
+      },
+      {
+        "title": "대규모 진화 전략: 강화학습을 넘어서는 LLM 미세조정",
+        "url": "https://arxiv.org/abs/2509.24372"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Evolution strategy",
+      "url": "https://en.wikipedia.org/wiki/Evolution_strategy"
+    }
+  }
+}
