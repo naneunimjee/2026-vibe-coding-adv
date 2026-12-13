@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "number": 17,
+  "date": "2026-12-13",
+  "collected_at": "2026-12-13T18:52:48+09:00",
+  "headline": "오늘은 개발 도구 소식이 가장 많았어요",
+  "highlight": "개발 도구",
+  "summary": "트렌드 7건, 이슈 4건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "hn:50867211",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T02:04:55+09:00",
+      "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+      "summary": "Home Assistant가 orjson 라이브러리의 보안 취약점을 해결하기 위해 2026.12.2 버전을 출시했어요. Nabu Casa는 예방 조치로 2026.12.1 및 이전 버전의 원격 접속을 비활성화했으며 업데이트 후 정상 이용이 가능해요. 취약점 해결을 위해 orjson을 대체한 Music Assistant와 ESPHome도 업데이트를 배포했어요.",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "score": 230,
+      "reactions": "포인트 230점",
+      "importance": 4
+    },
+    {
+      "id": "hn:50873078",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T14:21:47+09:00",
+      "title": "컴파일 시점에 검증하는 메모리 안전 C 및 C++",
+      "summary": "Safe C와 Safe C++는 컴파일러가 검증할 수 있는 C와 C++ 하위 집합을 수용해 수명, 이동, 스레드를 컴파일 시점에 검사해요. 안전성을 입증하지 못한 코드는 수정 대안과 함께 오류로 표시하며, 미검증 코드는 __unsafe 블록에 넣을 수 있어요. 기존 빌드 환경을 바꾸지 않고 CI에서 정적 검사 방식으로 실행할 수 있어요.",
+      "url": "https://safe-c-project.github.io/",
+      "score": 134,
+      "reactions": "포인트 134점",
+      "importance": 4
+    },
+    {
+      "id": "gn:38884",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-13T11:36:38+09:00",
+      "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+      "summary": "OpenAI가 제출한 리만 가설, 일반화 리만 가설, 확장 리만 가설 등 총 5개 정리가 형식 검증을 통과했어요. Mathlib 위에 작성된 1,081개 모듈과 199,784줄의 Lean 코드를 네트워크가 차단된 샌드박스에서 검증했어요. 해당 정리들은 Lean 기본 공리 3개에만 의존하며 여러 검증기에서 증명이 확인되었어요.",
+      "url": "https://news.hada.io/topic?id=38884&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38882",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-13T10:32:37+09:00",
+      "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+      "summary": "Home Assistant는 orjson 라이브러리의 취약점으로 인해 2026.12.2 즉시 업데이트를 권고했어요. 신뢰할 수 없는 데이터 처리 시 임의 코드 실행이나 조작 위험이 있으나 실제 악용 증거는 없어요. Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 원격 접속을 차단했어요.",
+      "url": "https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38874",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-13T06:50:11+09:00",
+      "title": "TensorFlow 2.22 출시, 향후 개발은 버그 수정과 의존성 업데이트에 집중",
+      "summary": "Google이 TensorFlow 2.22를 출시하며 향후 개발 자원을 치명적인 버그 수정과 의존성 업데이트에 집중하겠다고 밝혔어요. 이번 버전에서는 Python 3.14를 공식 지원하고 NVIDIA CUDA 13.0을 지원하는 별도 패키지를 추가했어요. 새로운 생성형 AI 프로젝트에는 Keras 3, JAX, TorchTPU 검토를 권장해요.",
+      "url": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50867581",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T02:42:47+09:00",
+      "title": "MediaTek AP 드라이버: WPA2 및 WPA3 인증 우회, SAE 키 복구, 사전 인증 DoS 등 취약점 발견",
+      "summary": "MediaTek의 독점 Wi-Fi 드라이버 mt_wifi에서 WPA2/WPA3 인증 우회와 SAE 키 복구, 사전 인증 DoS 등 다수의 취약점이 발견됐어요. 해당 드라이버는 여러 공유기 기본 펌웨어에 탑재되어 커널 내에서 인증을 직접 처리해요. 추가로 17개의 메모리 안전 버그 등이 확인됐으나 배포된 펌웨어에는 수정 패치가 대부분 빠져 있어요.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 339,
+      "reactions": "포인트 339점",
+      "importance": 3
+    },
+    {
+      "id": "gh:lovisdotio/cloud-lab",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GitHub",
+      "published_at": "2026-12-13T02:49:42+09:00",
+      "title": "WebGL 2 기반 실시간 볼류메트릭 구름 렌더러 Cloud Lab",
+      "summary": "Cloud Lab은 WebGL 2 기반의 실시간 볼류메트릭 구름 렌더러예요. 8가지 구름 형태와 7가지 조명 설정을 독립적으로 조합할 수 있어요. 빌드 단계나 런타임 패키지 의존성 없이 정적 사이트에 복사해 사용할 수 있어요.",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "score": 289,
+      "reactions": "스타 289개",
+      "importance": 3
+    },
+    {
+      "id": "hn:50871407",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T09:21:40+09:00",
+      "title": "PWA 설치를 훨씬 더 쉽게 만드는 웹 인스톨 API 출시",
+      "summary": "Microsoft Edge와 크로미엄 기반 브라우저에 웹 앱 설치를 돕는 Web Install API가 도입되었어요. 웹 앱 UI에 설치 버튼을 직접 배치하거나 다른 스토어 웹사이트에서 앱 설치를 유도할 수 있어요. 개발자는 HTML <install> 요소나 navigator.install() API 중 하나를 선택해 구현할 수 있어요.",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 191,
+      "reactions": "포인트 191점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50869295",
+      "section": "trend",
+      "topic": "기타",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T05:33:39+09:00",
+      "title": "A12Z SoC 탑재 2020년형 iPad Pro에서 구동되는 Debian Linux",
+      "summary": "A12Z SoC 기반 2020년형 iPad Pro 11인치 2세대에서 GNOME 기반 Debian 13을 구동하는 내용이에요. iPadOS는 유지되며 RP2350 보드의 부트롬 익스플로잇을 통해 테더링 방식으로 Linux를 부팅해요. 디스플레이, 터치, GPU 등은 지원되지만 카메라와 Apple Pencil 등은 작동하지 않아요.",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "score": 108,
+      "reactions": "포인트 108점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50870327",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T07:17:45+09:00",
+      "title": "BMDS – ESP32-P4 기반의 독립형 베어메탈 개인용 컴퓨터 환경",
+      "summary": "BMDS는 Olimex ESP32-P4-PC 보드를 데스크톱, 셸, 파일 관리자, 네트워킹을 갖춘 독립형 개인용 컴퓨터로 전환해 줘요. FreeRTOS를 커널로 사용하며 DOS처럼 단일 사용자 모델을 지향해요. 현재 v3.0 이전 칩의 1280×720 해상도를 지원하고 보드 자체에서 프로그램을 컴파일하는 셀프호스팅을 장기 목표로 두고 있어요.",
+      "url": "https://github.com/jthwho/bmds",
+      "score": 93,
+      "reactions": "포인트 93점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50872758",
+      "section": "issue",
+      "topic": "정책",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T13:10:39+09:00",
+      "title": "André와의 합의와 앞으로의 계획",
+      "summary": "André와 Ruby Central이 상호 면책 합의서에 서명하며 분쟁을 끝냈어요. 양측은 SF Ruby 기간에 직접 만나 대화를 나누며 서로를 탓하지 않는 합의를 이끌어냈어요. Ruby Central은 안정적인 기반을 마련했으며 Ruby Alliance 및 다음 RubyConf를 준비하고 있어요.",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "score": 32,
+      "reactions": "포인트 32점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "memory-safety",
+    "title": "메모리 안전",
+    "summary": "메모리 접근 과정에서 발생하는 오류와 보안 취약점으로부터 프로그램을 보호하는 상태예요.",
+    "read_minutes": 3,
+    "points": [
+      "메모리 안전은 버퍼 오버플로와 댕글링 포인터 같은 오류를 방지하는 개념이에요.",
+      "실제 보안 취약점의 약 70%가 메모리 안전 문제에서 발생해요.",
+      "가비지 컬렉션이나 컴파일 시점의 정적 분석을 통해 메모리 안전을 지켜요."
+    ],
+    "sections": [
+      {
+        "heading": "메모리 안전이란 무엇인가요",
+        "paragraphs": [
+          "메모리 안전은 소프트웨어가 메모리에 접근할 때 버퍼 오버플로나 댕글링 포인터와 같은 오류 및 보안 취약점으로부터 보호받는 상태를 말해요. C나 C++ 같은 언어는 메모리 주소를 직접 다루며 경계 검사를 하지 않는 임의 포인터 연산을 허용하기 때문에 메모리 안전을 스스로 보장하지 못해요. 반면에 자바와 같은 언어는 런타임에 배열 경계를 검사하고 잘못된 참조를 확인하여 안전을 유지해요."
+        ]
+      },
+      {
+        "heading": "왜 메모리 안전이 중요한가요",
+        "paragraphs": [
+          "메모리 안전 문제가 발생하면 시스템에 치명적인 보안 결함이 발생할 가능성이 매우 높아요. 마이크로소프트의 보안 분석 결과에 따르면 보고된 취약점의 70%가 메모리 안전 문제로 인해 발생했다고 밝혔어요. 구글 크로미움 프로젝트에서도 심각한 보안 버그 중 70% 정도가 메모리 관리 결함에서 비롯되었어요. 하트블리드나 sudo 권한 상승 버그 같은 잘 알려진 사건들도 메모리 안전 부재가 원인이었어요. 이러한 문제는 공간적으로 버퍼를 벗어나 쓰거나 읽는 현상뿐만 아니라 메모리를 해제한 뒤 다시 접근하는 시간적 오류로도 나타나요."
+        ]
+      },
+      {
+        "heading": "어떻게 메모리 안전을 확보하나요",
+        "paragraphs": [
+          "개발 환경에서는 다양한 기법을 적용하여 메모리 안전성을 높여요. 가비지 컬렉션을 탑재한 고수준 언어는 런타임에 메모리를 자동으로 회수하여 메모리 해제 관련 오류를 막아줘요. 반면 높은 성능이 요구되는 환경에서는 런타임 오버헤드를 피하기 위해 컴파일 시점 정적 분석을 도입해요. 러스트는 빌림 검사기를 이용해 컴파일 단계에서 메모리 규칙을 검증하며 검증할 수 없는 코드는 별도의 블록으로 분리해요. 최근에는 C와 C++ 환경에서도 포인터 연산이나 위험한 캐스팅을 제한하고 수명을 추적하는 검사 도구를 활용해 안전한 코드를 작성하도록 유도하고 있어요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: Memory safety",
+        "url": "https://en.wikipedia.org/wiki/Memory_safety"
+      },
+      {
+        "title": "컴파일 시점에 검증하는 메모리 안전 C 및 C++",
+        "url": "https://safe-c-project.github.io/"
+      }
+    ],
+    "wikipedia": {
+      "lang": "en",
+      "title": "Memory safety",
+      "url": "https://en.wikipedia.org/wiki/Memory_safety"
+    }
+  }
+}
