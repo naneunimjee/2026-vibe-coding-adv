@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "number": 18,
+  "date": "2026-12-14",
+  "collected_at": "2026-12-14T19:24:44+09:00",
+  "headline": "오늘은 보안 소식이 가장 많았어요",
+  "highlight": "보안",
+  "summary": "트렌드 8건, 이슈 3건, 오늘의 공부 1개를 골랐어요.",
+  "read_minutes": 5,
+  "items": [
+    {
+      "id": "gh:thita-ai/take-home-assignments",
+      "section": "trend",
+      "topic": "기타",
+      "source": "GitHub",
+      "published_at": "2026-12-13T23:24:10+09:00",
+      "title": "170개 주요 기술 기업 및 스타트업의 과제 전형 정보와 실습 스타터 모음",
+      "summary": "170개 기술 기업과 스타트업의 과제 전형 후기를 정리하고 자체 제작한 실습 과제를 제공해요. 지원자들의 보고를 바탕으로 과제 형식과 제한 시간 정보를 제공하며 일부는 실행 가능한 스타터 코드를 지원해요. 평가 기준과 돋보이는 방법도 함께 안내해요.",
+      "url": "https://github.com/thita-ai/take-home-assignments",
+      "score": 190,
+      "reactions": "스타 190개",
+      "importance": 4
+    },
+    {
+      "id": "gn:38974",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-14T16:02:44+09:00",
+      "title": "에이전트 26개로 1인 회사를 운영하며 작성한 Claude Code 한국어 가이드 7편",
+      "summary": "사람 한 명이 결재만 하고 기획과 코드, 배포 등은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오를 운영하며 겪은 일화와 설정을 정리했어요. 실제로 사용한 설정들을 공식 문서와 한 줄씩 대조해 한국어 가이드 7편으로 작성했어요.",
+      "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38970",
+      "section": "trend",
+      "topic": "AI",
+      "source": "GeekNews",
+      "published_at": "2026-12-14T13:37:44+09:00",
+      "title": "Opus와 Sonnet, 스킬에 명시된 규칙 반복 위반",
+      "summary": "최상위 모델 코딩 에이전트는 Superpowers 같은 스킬을 제거하고 결과 검증 스크립트만 남길 것이 권장돼요. 벤치마크 결과 Sol과 Terra의 해결률이 하락하고 세 모델 모두 시간과 비용이 늘어났어요. Hatamoto 개발 중 Opus와 Sonnet이 스킬 절차를 어겨 도구 호출이 차단된 사례는 7주간 3,787건에 달했어요.",
+      "url": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38966",
+      "section": "issue",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-14T12:34:59+09:00",
+      "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+      "summary": "Dropbear SSH에서 타이밍 정보 유출 취약점인 CVE-2026-146431이 보고되었어요. 해당 취약점으로 인해 ECDSA 개인 키가 추출될 수 있어요.",
+      "url": "https://news.hada.io/topic?id=38966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38964",
+      "section": "trend",
+      "topic": "보안",
+      "source": "GeekNews",
+      "published_at": "2026-12-14T12:04:16+09:00",
+      "title": "WithHuman, 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+      "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call을 실행 전에 검증하고 범위를 벗어나면 차단하는 오픈소스 보안 엔진이에요. 웹에서 설치 없이 세션을 실행해 차단 이유를 확인할 수 있으며 macOS에서는 brew로 설치가 가능해요.",
+      "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "gn:38954",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "GeekNews",
+      "published_at": "2026-12-14T10:20:02+09:00",
+      "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
+      "summary": "Google Chrome 팀이 2026년에 도입된 주요 웹 플랫폼 기능 33가지를 5개 분야로 나눠 소개했어요. text-fit과 contrast-color()를 통해 글자 크기와 색상을 자동 조절할 수 있어요. 또한 JavaScript 없이 헤더 숨김과 포커스 이동을 구현하고 반응형 iframe 등의 기능도 지원해요.",
+      "url": "https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "score": 0,
+      "reactions": "",
+      "importance": 4
+    },
+    {
+      "id": "hn:50880229",
+      "section": "trend",
+      "topic": "기타",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T04:39:58+09:00",
+      "title": "Vulkan 1.4를 지원하는 M4 Mac용 리눅스와 M5 출시 임박 및 Gravity Linux 발표",
+      "summary": "Gravity Linux가 M4 기기와 MacBook Neo를 지원하는 Alpha 버전을 공개했어요. GPU 드라이버에 Vulkan 1.4와 D3D12 지원을 더해 M4 Mac mini 등에서 게임 구동이 가능해요. M5 역공학도 완료되어 macOS 27.3 출시 후 13in M5 Macbook Air용 알파 지원이 제공될 예정이에요.",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "score": 558,
+      "reactions": "포인트 558점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50876802",
+      "section": "trend",
+      "topic": "개발 도구",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T23:28:14+09:00",
+      "title": "새 서버에서 진행하는 초기 설정 단계",
+      "summary": "작성자가 지난 10년간 여러 서버를 다루며 정리한 초기 설정 절차를 소개해요. 데비안 설치와 도메인 연결 후 일반 사용자 생성, dotfiles 및 SSH 키 등록, 방화벽과 시간대 설정을 진행해요. 이어서 자동 보안 업데이트, fail2ban, nginx 및 Let's Encrypt를 적용해 기본 환경을 완성해요.",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "score": 539,
+      "reactions": "포인트 539점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50876782",
+      "section": "trend",
+      "topic": "AI",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T23:26:20+09:00",
+      "title": "오픈 가중치 모델을 위한 결정론적 비트토렌트 인포해시 표준",
+      "summary": "이 표준은 서로 다른 도구가 동일한 모델 폴더에서 동일한 토렌트 인포해시를 생성하도록 규정해요. 도구마다 다른 조각 크기나 파일 순서 등으로 스웜이 나뉘는 문제를 막기 위해 마련되었어요. 파일 정렬, 조각 크기 계산, 패딩 방식 등을 고정해 항상 바이트 단위로 동일한 해시를 도출해요.",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "score": 301,
+      "reactions": "포인트 301점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50883376",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T09:33:06+09:00",
+      "title": "호스팅을 이전할 때 SPF 레코드를 반드시 정리하세요",
+      "summary": "실제 조직의 명의로 발송된 가짜 이메일을 받은 사례가 발생했어요. 해당 조직은 example.com에서 newhost.com으로 호스팅을 이전했으나 기존 SPF 레코드를 삭제하지 않은 상태였어요.",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "score": 87,
+      "reactions": "포인트 87점",
+      "importance": 3
+    },
+    {
+      "id": "hn:50887013",
+      "section": "issue",
+      "topic": "보안",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T17:18:11+09:00",
+      "title": "울워스 그룹 사이버 공격 대응 현황 안내",
+      "summary": "울워스 그룹은 사이버 공격으로 고객 보호를 위해 주요 시스템을 폐쇄했으며 온라인 서비스가 중단되었어요. 호주와 뉴질랜드의 모든 오프라인 매장은 정상 운영되어 매장 내 쇼핑과 결제는 가능해요. 정부 기관 및 보안 전문가와 함께 조사를 진행 중이며 시스템 복구 작업을 서두르고 있어요.",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "score": 29,
+      "reactions": "포인트 29점",
+      "importance": 3
+    }
+  ],
+  "study": {
+    "slug": "timing-attack",
+    "title": "타이밍 공격",
+    "summary": "연산 실행 시간의 차이를 정밀 측정하여 시스템 내부의 비밀 정보를 알아내는 부채널 공격이에요.",
+    "read_minutes": 2,
+    "points": [
+      "연산 처리 시간의 미세한 차이를 정밀 측정하여 내부 데이터를 역추론하는 부채널 공격이에요.",
+      "캐시 메모리 접근, 조건부 분기, 특정 연산자 특성 및 컴파일러 최적화로 인해 발생해요.",
+      "분기 없는 상수 시간 알고리즘 적용과 블라인딩 기술 도입을 통해 시간 변동을 방어해요."
+    ],
+    "sections": [
+      {
+        "heading": "타이밍 공격이란 무엇인가요",
+        "paragraphs": [
+          "타이밍 공격은 연산이 수행되는 데 걸리는 시간을 정밀하게 측정해 시스템 내부의 비밀 정보를 알아내는 부채널 공격이에요. 컴퓨터 연산은 입력된 데이터나 처리 방식에 따라 미세하게 소요 시간이 달라질 수 있어요. 공격자는 이러한 시간 차이를 통계적으로 분석하여 암호화 키나 유효한 계정 정보를 유추해 내요. RSA, 엘가말, 디지털 서명 알고리즘 같은 암호 체계뿐만 아니라, SSH 서버의 개인 키 유출이나 유닉스 계정 확인 등 다양한 시스템이 이 취약점의 대상이 되었어요."
+        ]
+      },
+      {
+        "heading": "왜 실행 시간 차이가 발생하나요",
+        "paragraphs": [
+          "실행 시간 차이는 소프트웨어 구조뿐만 아니라 하드웨어 동작 특성 때문에도 발생해요. 먼저 데이터 캐시가 있는 중앙처리장치에서는 메모리 접근 위치에 따라 캐시 적중과 캐시 미스가 일어나며 응답 시간이 달라져요. 또한 조건부 분기를 처리할 때 예측이 빗나가면 지연 시간이 크게 늘어나요. 정수 나눗셈이나 비트 이동 연산처럼 특정 수학 연산이 피연산자의 크기에 따라 서로 다른 처리 경로를 거치는 점도 시간 차이를 유발해요. 컴파일러 최적화 과정에서 의도치 않게 이러한 시간 변동이 생기기도 해요."
+        ]
+      },
+      {
+        "heading": "어떻게 공격을 방어할 수 있나요",
+        "paragraphs": [
+          "타이밍 공격을 막으려면 데이터의 내용과 상관없이 항상 일정한 시간 안에 연산이 끝나도록 설계해야 해요. 이를 상수 시간 알고리즘이라고 부르며, 분기문 없이 비트 연산을 누적해 모든 문자를 끝까지 확인하는 비교 함수가 대표적이에요. 실제로 넷BSD나 오픈BSD, OpenSSL 같은 환경에서는 전용 안전 함수를 제공해요. 또 다른 대응책으로는 암호화 시간과 키 사이의 상관관계를 끊어 주는 블라인딩 기술이 널리 쓰여요."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "위키백과: 타이밍 공격",
+        "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%EB%B0%8D_%EA%B3%B5%EA%B2%A9"
+      },
+      {
+        "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+        "url": "https://news.hada.io/topic?id=38966&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+      }
+    ],
+    "wikipedia": {
+      "lang": "ko",
+      "title": "타이밍 공격",
+      "url": "https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%EB%B0%8D_%EA%B3%B5%EA%B2%A9"
+    }
+  }
+}
